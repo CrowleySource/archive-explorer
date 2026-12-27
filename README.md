@@ -148,7 +148,7 @@ to read and a full A4 page at 300 dpi 1.3 s. With 1,000 documents a search takes
     scripts/         samples, evaluation, benchmark
     samples/         invented documents with the correct answers
     tests/           298 tests, 17 of them in a real browser
-    docs/            results, and a guide to the project (INTERVIEW.md)
+    docs/            results and screenshots
 
 ## Sources and licences
 
