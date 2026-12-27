@@ -65,6 +65,16 @@ def test_a_surname_that_is_also_a_greeting_is_kept():
     assert found("La riforma di Gentile fu discussa.", "PER") == ["Gentile"]
 
 
+@pytest.mark.parametrize("name", ["Riccardo Dell'Acqua", "Giulia Dell'Orto", "Anna Dall'Olio"])
+def test_names_are_not_cut_at_the_apostrophe(name):
+    text = f"Pavia, 10 aprile 1932\n\nIllustre collega Ricci,\nho letto la sua relazione.\n\n{name}"
+    assert found(text, "PER") == ["Ricci", name]
+
+
+def test_an_article_with_an_apostrophe_does_not_join_two_names():
+    assert found("Ho visto Roma, l'Italia e l'Africa.", "LOC") == ["Roma", "Italia", "Africa"]
+
+
 def test_names_do_not_continue_on_the_next_line():
     assert "Parrocchia di San Nicola" in found("Parrocchia di San Nicola\nTrapani", "ORG")
 

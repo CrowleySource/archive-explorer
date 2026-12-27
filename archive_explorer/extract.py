@@ -52,6 +52,7 @@ RULES = [(method, label, re.compile(pattern, re.MULTILINE)) for method, label, p
 DATELINE = re.compile(rf"(?:^|(?<=\n))(?P<name>{CAP}(?: (?:di |del |d[’'])?{CAP}){{0,3}}),? (?:li |lì |addì )?$")
 KNOWN_PLACE = re.compile(rf"\b(?P<name>{'|'.join(map(re.escape, sorted(PLACES, key=len, reverse=True)))})\b")
 FIRST_NAME_AND_SURNAME = re.compile(rf"\b(?P<name>{CAP}(?: {CAP})?)")
+AFTER_APOSTROPHE = re.compile(rf"(?<=\w)['’]{CAP}")
 
 
 @lru_cache(maxsize=1)
@@ -149,6 +150,12 @@ def trim_entity(tokens):
     return tokens
 
 
+def whole_word(text, end):
+    """The model may stop at an apostrophe: move the end of "Riccardo Dell'" to the end of "Dell'Acqua"."""
+    rest = AFTER_APOSTROPHE.match(text, end - 1 if text[end - 1] in "'’" else end)
+    return rest.end() if rest else end
+
+
 def find_with_model(mentions):
     """Names found by spaCy, after removing its typical mistakes on this kind of text."""
     readable = mentions.readable
@@ -162,7 +169,7 @@ def find_with_model(mentions):
             tokens = trim_entity([t for t in entity if start <= t.idx < end and not t.is_space])
             if not tokens:
                 continue
-            start = max(start, tokens[0].idx)
+            start, end = max(start, tokens[0].idx), whole_word(readable, end)
             greeting = GREETINGS.match(readable[start:end])
             start += greeting.end() if greeting else 0
             words = readable[start:end].split()

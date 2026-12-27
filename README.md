@@ -52,9 +52,10 @@ The rules were developed on 40 documents (dev). The 30 test documents have other
 They were frozen before the first measurement and scored once. "Version 1" is the first draft of this project on the same
 test scans.
 
-**The test scores were measured before the latest change to the rules**: greetings such as "Illustre" and "Spett." are no
-longer taken for names. That mistake was seen in the test set, so the test set is no longer untouched for the current
-version, and it has not been scored again. The dev scores are the same before and after the change.
+**The test scores were measured before the latest two changes to the rules**: greetings such as "Illustre" and "Spett."
+are no longer taken for names, and names such as "Riccardo Dell'Acqua" are no longer cut at the apostrophe. Both mistakes
+were seen in the test set, so the test set is no longer untouched for the current version, and it has not been scored
+again. The dev scores are the same before and after the changes.
 
 | | dev | **test** | test, 95% interval | version 1, test |
 |---|---|---|---|---|
@@ -90,8 +91,8 @@ document is always first and 0.5 when it is typically second. Reproduce with `py
   6 times out of 10). "Sciopero per l'orario
   di lavoro" does not find "le operaie chiedono le otto ore": single word vectors do not understand a sentence.
 - Three quarters of the OCR errors in the test set come from one register, read column by column instead of row by row.
-- Names: "Congregazione di Carità di Casalmaggiore" is taken whole, town included. The model cuts "Riccardo Dell'Acqua" at
-  the apostrophe, and takes Messina, the town, for an institution.
+- Names: "Congregazione di Carità di Casalmaggiore" is taken whole, town included. The model takes
+  Messina, the town, for an institution.
 - A grandfather and a grandson with the same name become one person until an archivist separates them.
 
 **Do the warnings help?** Words with OCR confidence below 90 are underlined. In the test set they are 6% of the words and
@@ -147,7 +148,7 @@ to read and a full A4 page at 300 dpi 1.3 s. With 1,000 documents a search takes
       static/        web page in plain JavaScript, no build step
     scripts/         samples, evaluation, benchmark
     samples/         invented documents with the correct answers
-    tests/           298 tests, 17 of them in a real browser
+    tests/           302 tests, 17 of them in a real browser
     docs/            results and screenshots
 
 ## Sources and licences
