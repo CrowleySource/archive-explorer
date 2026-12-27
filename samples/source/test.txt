@@ -1,0 +1,369 @@
+# test_01 | lettera | OldStandard | 1
+@date 1874-10-08
+@creator Ettore Morandi
+[Cremona|LOC], li [8 8bre 1874|DATE:1874-10-08]
+
+Stimatissimo [avv. Pavesi|PER:Cesare Pavesi],
+ho ricevuto la bozza del contratto per l'acquisto del mulino. Il prezzo mi pare giusto, ma non accetto di pagare le riparazioni del tetto. La prego di parlarne con il venditore prima di sabato.
+
+Con stima,
+[Ettore Morandi|PER]
+? words | contratto per il mulino
+? meaning | trattativa per comprare un immobile
+
+# test_02 | lettera | IMFellEnglish | 2
+@date 1874-10-14
+@creator Cesare Pavesi
+[Casalmaggiore|LOC], [14 ottobre 1874|DATE:1874-10-14]
+
+Egregio [signor Morandi|PER:Ettore Morandi],
+il venditore accetta la sua condizione. Il tetto sarà rifatto a sue spese entro [novembre 1874|DATE:1874-11]. Se crede, possiamo firmare a [Casalmaggiore|LOC] nel mio studio, alla presenza di due testimoni.
+
+[Cesare Pavesi|PER]
+? words | firmare con due testimoni
+? meaning | accordo raggiunto tra le parti
+
+# test_03 | registro | CourierPrime | 2
+@date 1881
+@creator Filanda Morandi
+[FILANDA MORANDI|ORG:Filanda Morandi]
+Registro delle operaie e degli operai, anno [1881|DATE:1881]
+
+N.	Cognome e nome	Luogo di nascita	Entrata
+1	[Colombo Battista|PER:Battista Colombo]	[Viadana|LOC]	[12.4.1881|DATE:1881-04-12]
+2	[Riva Maddalena|PER:Maddalena Riva]	[Sabbioneta|LOC]	[12.4.1881|DATE:1881-04-12]
+3	[Messina Clotilde|PER:Clotilde Messina]	[Cremona|LOC]	[2.5.1881|DATE:1881-05-02]
+4	[Bianchi Achille|PER:Achille Bianchi]	[Casalmaggiore|LOC]	[20.9.1881|DATE:1881-09-20]
+? words | registro degli operai della filanda
+? meaning | elenco del personale assunto
+? name | Clotilda Messina
+
+# test_04 | verbale | CrimsonText | 1
+@date 1886-03-14
+@creator Società Operaia di Mutuo Soccorso
+[Società Operaia di Mutuo Soccorso|ORG]
+Verbale dell'adunanza del [14 marzo 1886|DATE:1886-03-14]
+
+Presiede il socio [Achille Bianchi|PER]. Sono presenti trentadue soci. Il segretario [Umberto Firenze|PER] legge il bilancio, che viene approvato con ventinove voti. Si delibera un sussidio di lire venti alla vedova del socio [Battista Colombo|PER], caduto dal ponteggio.
+
+La seduta è tolta alle ore ventidue.
+Il segretario [U. Firenze|PER:Umberto Firenze]
+? words | bilancio approvato dai soci
+? meaning | aiuto economico dopo un incidente sul lavoro
+
+# test_05 | avviso | LibreBodoni | 1
+@date 1889-06-02
+@creator Comune di Casalmaggiore
+[COMUNE DI CASALMAGGIORE|ORG:Comune di Casalmaggiore]
+AVVISO
+
+Si avverte la popolazione che il ponte sul [Po|LOC] resterà chiuso ai carri dal giorno [10 giugno 1889|DATE:1889-06-10] per lavori urgenti. Il passaggio a piedi è permesso soltanto di giorno. I contravventori saranno puniti a norma di legge.
+
+Dalla residenza municipale, [2 giugno 1889|DATE:1889-06-02]
+Il Sindaco [cav. Arturo Conte|PER:Arturo Conte]
+? words | ponte chiuso ai carri
+? meaning | divieto di circolazione per i veicoli
+
+# test_06 | certificato | LibreBaskerville | 2
+@date 1892-01-23
+@creator Comune di Viadana
+[COMUNE DI VIADANA|ORG:Comune di Viadana]
+Estratto dell'atto di nascita
+
+L'anno milleottocentonovantadue, addì [ventitré gennaio milleottocentonovantadue|DATE:1892-01-23], avanti a me ufficiale dello stato civile è comparso [Achille Bianchi|PER], di anni trentacinque, operaio, il quale ha dichiarato che da [Maddalena Riva|PER], sua moglie, è nata una bambina a cui dà il nome di [Vittoria|PER:Vittoria Bianchi].
+
+L'ufficiale [Michele D'Angelo|PER]
+? words | atto di nascita di una bambina
+? meaning | un padre registra la figlia appena venuta al mondo
+
+# test_07 | ricevuta | CutiveMono | 1
+@date 1895-11-30
+@creator Clotilde Messina
+RICEVUTA
+
+Ricevo dal [signor Ettore Morandi|PER:Ettore Morandi] la somma di lire centoquaranta a saldo dell'affitto della casa in [via Cavour|LOC], per i mesi di settembre, ottobre e novembre.
+
+[Cremona|LOC], [30 novembre 1895|DATE:1895-11-30]
+[Clotilde Messina|PER]
+? words | saldo dell'affitto della casa
+? meaning | pagamento della pigione
+
+# test_08 | telegramma | SpecialElite | 2
+@date 1898-05-08
+@creator Guido Morandi
+TELEGRAMMA
+[MILANO|LOC:Milano] [8/5/1898|DATE:1898-05-08] ORE 16
+
+[ETTORE MORANDI|PER:Ettore Morandi] [CREMONA|LOC:Cremona]
+DISORDINI IN CITTÀ STOP TRENI FERMI STOP STO BENE STOP RESTO PRESSO [ZIO CARLO|PER:Carlo]
+[GUIDO|PER:Guido Morandi]
+? words | treni fermi in città
+? meaning | tumulti e proteste nelle strade
+
+# test_09 | lettera | PTSerif | 2
+@date 1901-02-03
+@creator Ines Fiorini
+[Sabbioneta|LOC], [3 febbraio 1901|DATE:1901-02-03]
+
+Gentile [signora Adele Morandi|PER:Adele Morandi],
+la ringrazio per la stufa che ha donato alla nostra classe. Da lunedì gli alunni non tengono più il cappotto durante le lezioni. Mi permetto di chiederle anche qualche quaderno per i più poveri.
+
+La maestra [Ines Fiorini|PER]
+? words | la stufa per gli alunni
+? meaning | riscaldamento di un'aula scolastica
+
+# test_10 | verbale | CourierPrime | 3
+@date 1903-09-27
+@creator Congregazione di Carità
+[Congregazione di Carità|ORG] di [Casalmaggiore|LOC]
+Seduta del [27 settembre 1903|DATE:1903-09-27]
+
+Sono presenti il presidente [don Luigi Sartori|PER:Luigi Sartori] e i consiglieri [Arturo Conte|PER] e [Adele Morandi|PER]. Si esaminano nove domande. Si concede pane gratuito per tre mesi a sei famiglie. La domanda di [Giovanni Riva|PER] è respinta perché egli risulta proprietario di un campo.
+? words | pane gratuito a sei famiglie
+? meaning | sostegno alimentare ai bisognosi
+
+# test_11 | lettera | IMFellEnglish | 1
+@date 1906-07-19
+@creator Vittoria Bianchi
+[Buenos Aires|LOC], [19 luglio 1906|DATE:1906-07-19]
+
+Cari genitori,
+il viaggio è durato ventisei giorni e ho sofferto il mare. Qui cucio camicie in un laboratorio di [genovesi|?]. Divido la stanza con due ragazze di [Parma|LOC]. Vi mando venti lire dentro la busta.
+
+Vostra figlia [Vittoria Bianchi|PER]
+? words | cucio camicie in laboratorio
+? meaning | emigrazione in Sudamerica
+? name | Vitoria Bianchi
+
+# test_12 | lettera | CrimsonText | 2
+@date 1909-01-05
+@creator Luigi Sartori
+[Casalmaggiore|LOC], [5 gennaio 1909|DATE:1909-01-05]
+
+Reverendo padre [Anselmo|PER],
+la scossa che ha distrutto [Messina|LOC] ci ha riempiti di dolore. In parrocchia abbiamo raccolto coperte e trecento lire, che la [Croce Rossa|ORG] porterà laggiù. Se arrivano orfani, qualche famiglia è pronta ad accoglierli.
+
+[Don Luigi Sartori|PER:Luigi Sartori]
+? words | coperte per gli orfani
+? meaning | soccorsi dopo il terremoto
+
+# test_13 | avviso | OldStandard | 3
+@date 1911-08-28
+@creator Comune di Cremona
+[COMUNE DI CREMONA|ORG:Comune di Cremona]
+UFFICIO D'IGIENE
+
+Per impedire la diffusione del colera è vietato vendere frutta tagliata e bere acqua dei pozzi. Le case dei malati saranno disinfettate. Chi ha febbre deve avvisare subito il medico condotto [dott. Emilio Zanetti|PER:Emilio Zanetti].
+
+[Cremona|LOC], [28 agosto 1911|DATE:1911-08-28]
+? words | vietato bere acqua dei pozzi
+? meaning | misure contro un'epidemia
+
+# test_14 | ricevuta | SpecialElite | 1
+@date 1913-04-12
+@creator Tipografia Fratelli Rota
+[Tipografia Fratelli Rota|ORG]
+[Mantova|LOC], [12-IV-1913|DATE:1913-04-12]
+
+Fattura n. 87 per la [Società Operaia di Mutuo Soccorso|ORG]
+
+Stampa di duecento copie dello statuto, lire 46
+Carta e legatura, lire 18
+Totale lire 64
+
+Pagato. [P. Rota|PER]
+? words | stampa di duecento copie dello statuto
+? meaning | spese di pubblicazione di un regolamento
+
+# test_15 | lettera | CourierPrime | 2
+@date 1916-08-11
+@creator Guido Morandi
+Zona di guerra, [11 agosto 1916|DATE:1916-08-11]
+
+Cara mamma,
+siamo entrati a [Gorizia|LOC] due giorni fa. Non ti racconto quello che ho visto. Il mio compagno [Pietro Riva|PER] è ferito a una gamba e l'hanno portato a [Udine|LOC]. Mandami calze di lana e tabacco.
+
+Tuo [Guido|PER:Guido Morandi]
+? words | calze di lana e tabacco
+? meaning | un soldato scrive dal fronte
+
+# test_16 | certificato | CrimsonText | 2
+@date 1917-02-20
+@creator Ospedale Maggiore
+[Ospedale Maggiore|ORG] di [Milano|LOC]
+
+Si certifica che il soldato [Pietro Riva|PER], nato a [Casalmaggiore|LOC] il [3 marzo 1894|DATE:1894-03-03], fu ricoverato in questo istituto dal [15 agosto 1916|DATE:1916-08-15] al [18 febbraio 1917|DATE:1917-02-18]. Gli è stata amputata la gamba sinistra. Non è più idoneo al servizio.
+
+[Milano|LOC], [20 febbraio 1917|DATE:1917-02-20]
+Il direttore [prof. Riccardo Dell'Acqua|PER:Riccardo Dell'Acqua]
+? words | ricoverato in questo istituto
+? meaning | invalidità di un reduce
+
+# test_17 | lettera | LibreBodoni | 2
+@date 1919-05-02
+@creator Adele Morandi
+[Cremona|LOC], [2 maggio 1919|DATE:1919-05-02]
+
+Caro [Guido|PER:Guido Morandi],
+tuo padre [Ettore|PER:Ettore Morandi] non lascia più il letto e il dottore scuote la testa. Le operaie chiedono le otto ore e la filanda è ferma da una settimana. Torna subito da [Trieste|LOC], ho bisogno di te.
+
+Tua madre [Adele|PER:Adele Morandi]
+? words | la filanda è ferma
+? meaning | sciopero per l'orario di lavoro
+
+# test_18 | verbale | PTSerif | 3
+@date 1920-10-17
+@creator Camera del Lavoro
+[Camera del Lavoro|ORG] di [Cremona|LOC]
+Verbale della riunione del [17 ottobre 1920|DATE:1920-10-17]
+
+[Clotilde Messina|PER] riferisce sulle trattative con la [Filanda Morandi|ORG]. La direzione offre un aumento di due lire al giorno. Dopo lunga discussione l'offerta è accettata con quarantuno voti contro dodici. [Battista Zanetti|PER] protesta e abbandona la sala.
+? words | offerta accettata con quarantuno voti
+? meaning | negoziato sul salario
+
+# test_19 | lettera | CutiveMono | 2
+@date 1922-11-06
+@creator Banca Popolare di Cremona
+[Banca Popolare di Cremona|ORG]
+[Cremona|LOC], [6 novembre 1922|DATE:1922-11-06]
+
+Spett. [Filanda Morandi|ORG],
+vi comunichiamo che la vostra domanda di mutuo non può essere accolta. Le garanzie presentate non sono sufficienti e il prezzo della seta continua a scendere. Restiamo a disposizione per un colloquio.
+
+Il direttore [Oreste Villa|PER]
+? words | domanda di mutuo non accolta
+? meaning | rifiuto di un finanziamento all'azienda
+
+# test_20 | registro | OldStandard | 2
+@date 1924
+@creator Scuola Elementare di Sabbioneta
+[Scuola Elementare di Sabbioneta|ORG]
+Registro degli scolari, anno [1924|DATE:1924]
+
+[Bianchi Teresa|PER:Teresa Bianchi]	nata a [Sabbioneta|LOC]	[7.1.1915|DATE:1915-01-07]	promossa
+[Conte Aurelio|PER:Aurelio Conte]	nato a [Viadana|LOC]	[19.3.1914|DATE:1914-03-19]	promosso
+[Zanetti Elsa|PER:Elsa Zanetti]	nata a [Mantova|LOC]	[30.10.1914|DATE:1914-10-30]	respinta
+
+La maestra [Ines Fiorini|PER]
+? words | registro degli scolari promossi
+? meaning | risultati di fine anno dei bambini
+
+# test_21 | lettera | LibreBaskerville | 1
+@date 1926-03-15
+@creator Guido Morandi
+[Cremona|LOC], [15 marzo 1926|DATE:1926-03-15]
+
+Egregio [signor Lefèvre|PER:Lefèvre],
+i cinque telai promessi da [Lione|LOC] sono arrivati, ma uno ha l'ingranaggio spezzato. Chiedo che mandiate un meccanico oppure un pezzo di ricambio. Finché non funziona tutto, trattengo l'ultima rata.
+
+[Guido Morandi|PER]
+? words | telai con ingranaggio spezzato
+? meaning | reclamo per un macchinario difettoso
+? name | Lefevre
+
+# test_22 | avviso | SpecialElite | 2
+@date 1928-09-01
+@creator Teatro Sociale
+[TEATRO SOCIALE|ORG:Teatro Sociale]
+[Mantova|LOC]
+
+Sabato [15 settembre 1928|DATE:1928-09-15] alle ore ventuno il soprano [Livia Dall'Olio|PER] canterà arie di [Verdi|PER] e di [Puccini|PER]. L'incasso andrà ai ciechi di guerra. I posti si prenotano al botteghino.
+
+[1 settembre 1928|DATE:1928-09-01]
+? words | arie di Verdi e di Puccini
+? meaning | concerto di beneficenza
+
+# test_23 | lettera | CrimsonText | 3
+@date 1930-06-24
+@creator Cesare Pavesi
+[Parma|LOC], [24 giugno 1930|DATE:1930-06-24]
+
+Caro [Guido Morandi|PER],
+i creditori hanno perso la pazienza e il tribunale nominerà un curatore. Ti consiglio di vendere subito la villa di [Viadana|LOC], prima che la mettano all'asta. Mio nonno difese la tua famiglia e farò lo stesso.
+
+[Avv. Cesare Pavesi|PER:Cesare Pavesi]
+? words | vendere la villa prima dell'asta
+? meaning | fallimento dell'impresa
+
+# test_24 | telegramma | CourierPrime | 1
+@date 1931-12-02
+@creator Elsa Zanetti
+TELEGRAMMA
+[GENOVA|LOC:Genova] [2/12/1931|DATE:1931-12-02]
+
+[EMILIO ZANETTI|PER:Emilio Zanetti] [CREMONA|LOC:Cremona]
+PIROSCAFO IN RITARDO CAUSA NEBBIA STOP ARRIVO GIOVEDÌ SERA STOP PREPARATE LA CAMERA
+[ELSA|PER:Elsa Zanetti]
+? words | piroscafo in ritardo
+? meaning | cattivo tempo che ritarda un viaggio per mare
+
+# test_25 | lettera | OldStandard | 2
+@date 1932-04-10
+@creator Riccardo Dell'Acqua
+[Pavia|LOC], [10 aprile 1932|DATE:1932-04-10]
+
+Illustre collega [Zanetti|PER:Emilio Zanetti],
+ho letto la sua relazione sulla malaria nelle risaie. I dati sono chiari: dove si è bonificato, i casi sono dimezzati. Vorrei pubblicarla sulla rivista dell'[Università di Pavia|ORG].
+
+[Riccardo Dell'Acqua|PER]
+? words | relazione sulla malaria nelle risaie
+? meaning | ricerca medica sulle paludi
+
+# test_26 | certificato | IMFellEnglish | 2
+@date 1933-10-07
+@creator Parrocchia di Santo Stefano
+[Parrocchia di Santo Stefano|ORG]
+[Casalmaggiore|LOC]
+
+Il sottoscritto parroco attesta che il giorno [7 ottobre 1933|DATE:1933-10-07] si sono uniti in matrimonio [Aurelio Conte|PER], fornaio, e [Teresa Bianchi|PER], sarta. Testimoni furono [Pietro Riva|PER] e [Ines Fiorini|PER].
+
+Il parroco [don Celestino Rota|PER:Celestino Rota]
+? words | uniti in matrimonio dal parroco
+? meaning | nozze tra un panettiere e una sarta
+
+# test_27 | verbale | CutiveMono | 2
+@date 1934-02-11
+@creator Cooperativa Agricola di Viadana
+[Cooperativa Agricola di Viadana|ORG]
+Assemblea dei soci, [11 febbraio 1934|DATE:1934-02-11]
+
+Il presidente [Giovanni Riva|PER] propone l'acquisto di un trattore. Il socio [Michele Colombo|PER] osserva che il grano dell'anno scorso è ancora nei magazzini. L'assemblea rinvia ogni decisione a primavera e approva la riparazione del forno comune.
+? words | acquisto di un trattore
+? meaning | meccanizzazione del lavoro nei campi
+
+# test_28 | lettera | PTSerif | 1
+@date 1935-01-20
+@creator Livia Dall'Olio
+[Vienna|LOC], [20 gennaio 1935|DATE:1935-01-20]
+
+Cara [Elsa|PER:Elsa Zanetti],
+qui nevica da giorni e la voce mi è tornata solo ieri. Il pubblico è gentile ma freddo. Ti spedisco il manifesto della serata e una fotografia con il direttore d'orchestra. In aprile canterò a [Praga|LOC].
+
+[Livia Dall'Olio|PER]
+? words | fotografia con il direttore d'orchestra
+? meaning | tournée di una cantante all'estero
+
+# test_29 | avviso | CrimsonText | 1
+@date 1936-07-10
+@creator Tribunale di Cremona
+[TRIBUNALE DI CREMONA|ORG:Tribunale di Cremona]
+Vendita giudiziaria
+
+Il giorno [30 luglio 1936|DATE:1936-07-30] saranno venduti al miglior offerente i beni della [Filanda Morandi|ORG]: dodici telai, una caldaia a vapore e il fabbricato di [via Ghisleri|LOC]. Il prezzo di partenza è di lire sessantamila.
+
+[Cremona|LOC], [10 luglio 1936|DATE:1936-07-10]
+Il cancelliere [Amedeo Villa|PER]
+? words | beni venduti al miglior offerente
+? meaning | liquidazione di una fabbrica
+
+# test_30 | lettera | SpecialElite | 3
+@date 1938-09-18
+@creator Teresa Conte
+[Casalmaggiore|LOC], [18 settembre 1938|DATE:1938-09-18]
+
+Cara maestra [Fiorini|PER:Ines Fiorini],
+mio marito [Aurelio|PER:Aurelio Conte] ha comprato la radio e la sera vengono tutti i vicini ad ascoltarla. La nostra bambina ha imparato l'alfabeto dai suoi vecchi libri. Venga a trovarci a [Pasqua|?].
+
+[Teresa Conte|PER:Teresa Conte]
+? words | la radio e i vicini
+? meaning | una piccola impara a leggere

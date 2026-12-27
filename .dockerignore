@@ -1,0 +1,10 @@
+.git
+.venv
+.pytest_cache
+.ruff_cache
+**/__pycache__
+*.db
+*.db-journal
+samples/fonts
+tests
+docs

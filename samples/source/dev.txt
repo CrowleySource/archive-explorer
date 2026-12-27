@@ -1,0 +1,495 @@
+# dev_01 | lettera | PTSerif | 1
+@date 1912-03-12
+@creator Pietro Marchetti
+[Tunisi|LOC], [12 marzo 1912|DATE:1912-03-12]
+
+Caro fratello,
+sono arrivato a [Tunisi|LOC] dopo tre giorni di mare. [Carlo Bellini|PER] mi ha trovato una stanza vicino al porto. Domani comincio il lavoro nella sua falegnameria.
+
+Tuo [Pietro Marchetti|PER]
+? words | stanza vicino al porto
+? meaning | falegnameria vicino al porto
+? name | Carlo Belini
+
+# dev_02 | lettera | CourierPrime | 2
+@date 1912-04-04
+@creator Rosa Marchetti
+[Trapani|LOC], [4 aprile 1912|DATE:1912-04-04]
+
+Caro [Pietro|PER:Pietro Marchetti],
+la mamma ha pianto leggendo la tua lettera. Qui a [Trapani|LOC] la pesca va male e molti vogliono partire. Saluta il [signor Bellini|PER:Carlo Bellini] da parte nostra.
+
+Tua sorella [Rosa Marchetti|PER]
+? words | la pesca va male
+? meaning | pescatori siciliani
+
+# dev_03 | lettera | OldStandard | 1
+@date 1913-09-20
+@creator Lucia Conti
+[Tunisi|LOC], [20 settembre 1913|DATE:1913-09-20]
+
+Gentile [signor Bellini|PER:Carlo Bellini],
+le confermo che la scuola italiana aprirà in ottobre. Cerchiamo banchi e sedie per quaranta bambini. Il maestro [Antonio Ferrara|PER] arriverà da [Palermo|LOC] la prossima settimana.
+
+[Lucia Conti|PER]
+? words | banchi e sedie per la scuola
+? meaning | mobili per la classe
+
+# dev_04 | lettera | CrimsonText | 2
+@date 1915-01-08
+@creator Pietro Marchetti
+[Biserta|LOC], [8 gennaio 1915|DATE:1915-01-08]
+
+Cara [Rosa|PER:Rosa Marchetti],
+ho lasciato la bottega e ora lavoro ai cantieri di [Biserta|LOC]. La paga è migliore ma le giornate sono lunghe. Presto ti manderò il denaro per il viaggio.
+
+[Pietro Marchetti|PER]
+? words | lavoro ai cantieri
+? meaning | stipendio degli operai
+
+# dev_05 | lettera | IMFellEnglish | 2
+@date 1919-06-02
+@creator Elena Greco
+[Palermo|LOC], [2 giugno 1919|DATE:1919-06-02]
+
+Caro [Antonio Ferrara|PER],
+il piroscafo salperà da [Palermo|LOC] sabato mattina. A bordo ci sono i libri per la tua biblioteca e due casse di medicine per il dottor [Giuseppe Amato|PER].
+
+[Elena Greco|PER]
+? words | casse di medicine
+? meaning | una nave in partenza
+
+# dev_06 | lettera | PTSerif | 3
+@date 1920-11-15
+@creator Giuseppe Amato
+[Tunisi|LOC], [15 novembre 1920|DATE:1920-11-15]
+
+Gentile [Lucia Conti|PER],
+molti alunni hanno la febbre. Consiglio di chiudere le aule per dieci giorni e di far bollire l'acqua. Passerò a visitare i piccoli ogni mattina.
+
+[Giuseppe Amato|PER]
+? words | alunni con la febbre
+? meaning | malattia dei bambini
+
+# dev_07 | lettera | CourierPrime | 1
+@date 1922-05-03
+@creator Salvatore Russo
+[Susa|LOC], [3 maggio 1922|DATE:1922-05-03]
+
+Caro [Carlo Bellini|PER],
+la vendemmia dello scorso anno è stata buona e il vino si vende bene. Vorrei comprare altra terra vicino a [Susa|LOC]. Puoi prestarmi mille franchi fino a dicembre?
+
+[Salvatore Russo|PER]
+? words | vendemmia e vino
+? meaning | agricoltura e vigneti
+
+# dev_08 | lettera | OldStandard | 2
+@date 1922-05-28
+@creator Carlo Bellini
+[Tunisi|LOC], [28 maggio 1922|DATE:1922-05-28]
+
+Caro [Salvatore Russo|PER],
+ti presterò la somma che chiedi senza interessi. Firmeremo un contratto davanti al notaio [Paolo Vitale|PER] quando verrai a [Tunisi|LOC].
+
+[Carlo Bellini|PER]
+? words | contratto davanti al notaio
+? meaning | prestito di denaro
+
+# dev_09 | lettera | CrimsonText | 1
+@date 1924-08-10
+@creator Rosa Marchetti
+[Trapani|LOC], [10 agosto 1924|DATE:1924-08-10]
+
+Caro [Pietro Marchetti|PER],
+mi sposo a settembre con [Matteo Leone|PER]. La cerimonia sarà nella chiesa di [San Lorenzo|?] a [Trapani|LOC]. Ti prego, torna a casa almeno per quel giorno.
+
+[Rosa Marchetti|PER]
+? words | mi sposo a settembre
+? meaning | matrimonio in chiesa
+? name | Mateo Leone
+
+# dev_10 | lettera | IMFellEnglish | 2
+@date 1926-02-06
+@creator Antonio Ferrara
+[Tunisi|LOC], [6 febbraio 1926|DATE:1926-02-06]
+
+Gentile [Elena Greco|PER],
+un incendio ha distrutto metà della biblioteca. Abbiamo salvato i registri della scuola ma i giornali sono perduti. Ogni volume che potrà spedire da [Palermo|LOC] sarà prezioso.
+
+[Antonio Ferrara|PER]
+? words | incendio della biblioteca
+? meaning | fuoco e libri bruciati
+
+# dev_11 | lettera | PTSerif | 3
+@date 1931-07-19
+@creator Pietro Marchetti
+[Biserta|LOC], [19 luglio 1931|DATE:1931-07-19]
+
+Caro [Matteo Leone|PER],
+le fotografie che [Rosa|PER:Rosa Marchetti] mi ha mandato sono sul tavolo della cucina. I bambini le assomigliano molto. Quest'inverno verrò finalmente a conoscerli.
+
+[Pietro Marchetti|PER]
+? words | fotografie sul tavolo della cucina
+? meaning | immagini dei nipoti
+
+# dev_12 | lettera | CourierPrime | 1
+@date 1934-10-30
+@creator Teresa Bellini
+[Tunisi|LOC], [30 ottobre 1934|DATE:1934-10-30]
+
+Cara [Lucia Conti|PER],
+mio padre [Carlo Bellini|PER] è morto lunedì. Voleva lasciare i suoi strumenti alla scuola, perché i ragazzi imparino il mestiere. Il funerale sarà domani a [Tunisi|LOC].
+
+[Teresa Bellini|PER]
+? words | strumenti lasciati alla scuola
+? meaning | morte di un genitore
+
+# dev_13 | lettera | OldStandard | 2
+@date 1908-02-09
+@creator Caterina Fontana
+[Genova|LOC], [9 febbraio 1908|DATE:1908-02-09]
+
+Egregio [dottor Ricci|PER:Ricci],
+mio marito [Luigi Fontana|PER] è partito per [Marsiglia|LOC] e non scrive da due mesi. Lei conosce il console: può chiedere notizie? Sono molto preoccupata.
+
+[Caterina Fontana|PER]
+? words | notizie dal console
+? meaning | moglie in ansia
+
+# dev_14 | lettera | CrimsonText | 1
+@date 1908-03-01
+@creator Luigi Fontana
+[Marsiglia|LOC], [1 marzo 1908|DATE:1908-03-01]
+
+Cara [Caterina|PER:Caterina Fontana],
+sono stato in ospedale ma ora cammino di nuovo. Il signor [Bruno Costa|PER] mi ospita in casa sua. Tornerò a [Genova|LOC] con il primo treno di aprile.
+
+[Luigi Fontana|PER]
+? words | il primo treno di aprile
+? meaning | guarigione di un malato
+
+# dev_15 | lettera | IMFellEnglish | 2
+@date 1911-06-17
+@creator Irene De Santis
+[Napoli|LOC], [17 giugno 1911|DATE:1911-06-17]
+
+Stimato professor [Enrico Galli|PER],
+durante gli scavi abbiamo trovato tre vasi e una moneta d'argento. Vorrei inviarle i disegni a [Roma|LOC] perché possa studiarli.
+
+[Irene De Santis|PER]
+? words | tre vasi e una moneta d'argento
+? meaning | scoperta archeologica
+? name | Enrico Gali
+
+# dev_16 | lettera | PTSerif | 1
+@date 1911-06-25
+@creator Enrico Galli
+[Roma|LOC], [25 giugno 1911|DATE:1911-06-25]
+
+Gentile [Irene De Santis|PER],
+i suoi disegni sono splendidi. Il museo vuole esporre i vasi in autunno. Venga a [Roma|LOC], le pagheremo il viaggio e l'albergo.
+
+[Enrico Galli|PER]
+? words | esporre i vasi al museo
+? meaning | mostra di oggetti antichi
+
+# dev_17 | lettera | CourierPrime | 3
+@date 1917-12-03
+@creator Marco Neri
+[Livorno|LOC], [3 dicembre 1917|DATE:1917-12-03]
+
+Caro [Bruno Costa|PER],
+la fabbrica ha licenziato cento persone. [Davide Serra|PER] organizza una riunione domenica per decidere che cosa fare. Abbiamo bisogno del tuo consiglio.
+
+[Marco Neri|PER]
+? words | la fabbrica ha licenziato cento persone
+? meaning | sciopero degli operai
+
+# dev_18 | lettera | OldStandard | 2
+@date 1923-08-22
+@creator Davide Serra
+[Torino|LOC], [22 agosto 1923|DATE:1923-08-22]
+
+Caro [Marco Neri|PER],
+mia figlia ha superato l'esame e comincerà a studiare medicina a [Torino|LOC]. È la prima donna della famiglia ad andare all'università. Festeggeremo a [Livorno|LOC].
+
+[Davide Serra|PER]
+? words | studiare medicina all'università
+? meaning | laurea di una ragazza
+
+# dev_19 | verbale | CourierPrime | 2
+@date 1914-01-18
+@creator Società Dante Alighieri
+[Società Dante Alighieri|ORG]
+Comitato di [Tunisi|LOC]
+Verbale della seduta del [18 gennaio 1914|DATE:1914-01-18]
+
+Presiede [Carlo Bellini|PER]. La segretaria [Lucia Conti|PER] riferisce che gli iscritti alla scuola serale sono saliti a novanta. Si approva all'unanimità l'acquisto di sei lampade. [Antonio Ferrara|PER] chiede un secondo insegnante.
+
+La seduta è tolta alle ore ventuno.
+? words | acquisto di sei lampade
+? meaning | corsi di sera per adulti
+
+# dev_20 | avviso | OldStandard | 1
+@date 1914-06-20
+@creator Regio Consolato d'Italia
+[REGIO CONSOLATO D'ITALIA|ORG:Regio Consolato d'Italia]
+AVVISO
+
+Tutti i cittadini nati nell'anno [1894|DATE:1894] devono presentarsi alla visita di leva. Chi non si presenta sarà dichiarato renitente. Portare un documento e due fotografie.
+
+[Tunisi|LOC], [20 giugno 1914|DATE:1914-06-20]
+Il console [comm. Ernesto Valle|PER:Ernesto Valle]
+? words | visita di leva
+? meaning | arruolamento dei giovani nell'esercito
+
+# dev_21 | registro | CourierPrime | 1
+@date 1911
+@creator Regia Agenzia Consolare di Biserta
+[Regia Agenzia Consolare di Biserta|ORG]
+Registro degli sbarcati, anno [1911|DATE:1911]
+
+N.	Cognome e nome	Provenienza	Data di arrivo
+1	[Marchetti Pietro|PER:Pietro Marchetti]	[Trapani|LOC]	[9.3.1911|DATE:1911-03-09]
+2	[Greco Tommaso|PER:Tommaso Greco]	[Palermo|LOC]	[9.3.1911|DATE:1911-03-09]
+3	[Leone Agata|PER:Agata Leone]	[Marsala|LOC]	[21.3.1911|DATE:1911-03-21]
+4	[Russo Salvatore|PER:Salvatore Russo]	[Pantelleria|LOC]	[2.4.1911|DATE:1911-04-02]
+? words | registro degli sbarcati
+? meaning | lista degli emigranti giunti via mare
+? name | Agata Leoni
+
+# dev_22 | certificato | CrimsonText | 2
+@date 1925-06-09
+@creator Comune di Trapani
+[COMUNE DI TRAPANI|ORG:Comune di Trapani]
+Ufficio dello stato civile
+
+L'anno millenovecentoventicinque, addì [nove giugno millenovecentoventicinque|DATE:1925-06-09], è nato in questo comune [Giacomo Leone|PER], figlio di [Matteo Leone|PER], pescatore, e di [Rosa Marchetti|PER], casalinga.
+
+L'ufficiale dello stato civile [Vito Amoroso|PER]
+? words | ufficio dello stato civile
+? meaning | certificato di nascita di un maschietto
+
+# dev_23 | ricevuta | CourierPrime | 2
+@date 1923-02-05
+@creator Falegnameria Bellini
+[Falegnameria Bellini|ORG]
+[Tunisi|LOC], [5 febbraio 1923|DATE:1923-02-05]
+
+Ricevuta n. 31
+
+Riparazione di otto finestre, franchi 120
+Un armadio di noce, franchi 210
+Totale franchi 330
+
+Ricevo a saldo dal [dottor Amato|PER:Giuseppe Amato].
+[Carlo Bellini|PER]
+? words | riparazione di otto finestre
+? meaning | conto del falegname
+
+# dev_24 | telegramma | CrimsonText | 1
+@date 1924-09-07
+@creator Pietro Marchetti
+TELEGRAMMA
+[BISERTA|LOC:Biserta] [7/9/1924|DATE:1924-09-07]
+
+[ROSA MARCHETTI|PER:Rosa Marchetti] [TRAPANI|LOC:Trapani]
+NAVE PARTITA STOP ARRIVO MARTEDÌ MATTINA STOP PORTO REGALI PER GLI SPOSI
+[PIETRO|PER:Pietro Marchetti]
+? words | nave partita arrivo martedì
+? meaning | un parente viene alle nozze
+
+# dev_25 | lettera | IMFellEnglish | 2
+@date 1879-11-03
+@creator Teodoro Vitale
+[La Goletta|LOC], li [3 9bre 1879|DATE:1879-11-03]
+
+Pregiatissimo [cav. Sforza|PER:Sforza],
+la tonnara ha reso quest'anno novecento barili, ma il sale manca e i pescatori chiedono la paga arretrata. Attendo istruzioni prima di vendere il pesce ai mercanti di [Livorno|LOC].
+
+Devotissimo,
+[Teodoro Vitale|PER]
+? words | barili della tonnara
+? meaning | commercio di prodotti ittici
+
+# dev_26 | registro | OldStandard | 2
+@date 1913
+@creator Regia Scuola Italiana di Tunisi
+[Regia Scuola Italiana di Tunisi|ORG]
+Registro delle iscrizioni, anno [1913|DATE:1913]
+
+[Amato Beatrice|PER:Beatrice Amato]	nata a [Tunisi|LOC]	[14.5.1905|DATE:1905-05-14]	classe terza
+[Bellini Teresa|PER:Teresa Bellini]	nata a [Tunisi|LOC]	[2.11.1906|DATE:1906-11-02]	classe seconda
+[Vitale Francesco|PER:Francesco Vitale]	nato a [La Goletta|LOC]	[28.8.1904|DATE:1904-08-28]	classe quarta
+
+La direttrice [Lucia Conti|PER]
+? words | registro delle iscrizioni
+? meaning | elenco degli allievi per classe
+
+# dev_27 | avviso | CrimsonText | 2
+@date 1927-03-01
+@creator Compagnia di Navigazione Tirrenia
+[COMPAGNIA DI NAVIGAZIONE TIRRENIA|ORG:Compagnia di Navigazione Tirrenia]
+ORARIO DEI PIROSCAFI
+
+Dal [1° marzo 1927|DATE:1927-03-01] il piroscafo per [Palermo|LOC] parte ogni martedì e venerdì alle ore diciotto. Il biglietto di terza classe costa novanta lire. I bambini sotto i quattro anni viaggiano gratis.
+
+L'agente [Giorgio Falco|PER]
+? words | orario dei piroscafi per Palermo
+? meaning | prezzi e partenze dei traghetti
+
+# dev_28 | lettera | CourierPrime | 3
+@date 1917-11-12
+@creator Tommaso Greco
+[Padova|LOC], [12 novembre 1917|DATE:1917-11-12]
+
+Cara [Elena|PER:Elena Greco],
+abbiamo lasciato tutto e marciato per quattro notti sotto la pioggia. Tanti compagni sono prigionieri. Io sono vivo e ho ancora le scarpe che mi hai regalato. Non credere ai giornali.
+
+Tuo fratello [Tommaso Greco|PER]
+? words | marciato per quattro notti sotto la pioggia
+? meaning | ritirata dei soldati in guerra
+
+# dev_29 | certificato | OldStandard | 1
+@date 1918-12-04
+@creator Croce Rossa Italiana
+[CROCE ROSSA ITALIANA|ORG:Croce Rossa Italiana]
+Comitato di [Palermo|LOC]
+
+Si dichiara che la signorina [Beatrice Amato|PER] ha prestato servizio come infermiera volontaria durante l'epidemia di influenza, dal [1 ottobre 1918|DATE:1918-10-01] al [30 novembre 1918|DATE:1918-11-30], con grande coraggio.
+
+[Palermo|LOC], [4 dicembre 1918|DATE:1918-12-04]
+Il presidente [march. Ottavio Sanfilippo|PER:Ottavio Sanfilippo]
+? words | infermiera volontaria durante l'influenza
+? meaning | attestato di merito per chi curava i malati
+
+# dev_30 | verbale | PTSerif | 2
+@date 1921-05-22
+@creator Società Operaia Italiana di Biserta
+[Società Operaia Italiana di Biserta|ORG]
+Adunanza del [22 maggio 1921|DATE:1921-05-22]
+
+Il presidente [Salvatore Russo|PER] comunica che la cassa è quasi vuota. [P. Marchetti|PER:Pietro Marchetti] propone di aumentare la quota mensile da due a tre franchi. La proposta è respinta con quindici voti contro undici. Si nomina una commissione per rivedere le spese.
+? words | aumentare la quota mensile
+? meaning | difficoltà finanziarie dell'associazione
+
+# dev_31 | lettera | OldStandard | 2
+@date 1929-10-08
+@creator Paolo Vitale
+[Tunisi|LOC], [8 ottobre 1929|DATE:1929-10-08]
+
+Gentile signorina [Teresa Bellini|PER],
+come notaio di famiglia ho aperto la busta sigillata. La casa di [via Malta|LOC] andrà a lei, la bottega a suo cugino [Franco Bellini|PER]. Per la firma la aspetto con un documento valido.
+
+[Paolo Vitale|PER]
+? words | busta sigillata dal notaio
+? meaning | eredità e testamento
+
+# dev_32 | telegramma | CourierPrime | 2
+@date 1934-10-29
+@creator Teresa Bellini
+TELEGRAMMA
+[TUNISI|LOC:Tunisi] [29/10/1934|DATE:1934-10-29] ORE 9
+
+[FRANCO BELLINI|PER:Franco Bellini] [SUSA|LOC:Susa]
+BABBO GRAVISSIMO STOP VIENI SUBITO STOP PORTA IL MEDICO
+[TERESA|PER:Teresa Bellini]
+? words | vieni subito con il medico
+? meaning | cattive notizie sulla salute del padre
+
+# dev_33 | ricevuta | IMFellEnglish | 1
+@date 1909-12-22
+@creator Libreria Fratelli Danon
+[Libreria Fratelli Danon|ORG]
+[Tunisi|LOC], [22-XII-1909|DATE:1909-12-22]
+
+Venduti al [maestro Ferrara|PER:Antonio Ferrara]:
+due dizionari, franchi 14
+un atlante, franchi 9
+dodici abbecedari, franchi 18
+
+Totale franchi 41. Resta da pagare la metà.
+? words | dizionari e un atlante
+? meaning | acquisto di libri scolastici
+
+# dev_34 | lettera | CrimsonText | 3
+@date 1912-10-30
+@creator Bruno Costa
+[Marsiglia|LOC], [30 ottobre 1912|DATE:1912-10-30]
+
+Caro [Luigi|PER:Luigi Fontana],
+la polizia cerca gli operai che hanno parlato in piazza. [Bruno|PER] il fornaio, mio cugino, dorme in cantina da tre giorni. Brucia questa lettera e non scrivere al vecchio indirizzo.
+
+[Bruno Costa|PER]
+? words | la polizia cerca gli operai
+? meaning | persecuzione politica e clandestinità
+
+# dev_35 | avviso | CourierPrime | 2
+@date 1931-04-15
+@creator Museo Archeologico di Napoli
+[MUSEO ARCHEOLOGICO DI NAPOLI|ORG:Museo Archeologico di Napoli]
+
+La sala dei bronzi resta chiusa al pubblico per il restauro del soffitto. Gli studiosi possono chiedere un permesso scritto alla direzione. La riapertura è prevista per [settembre 1931|DATE:1931-09].
+
+[Napoli|LOC], [15 aprile 1931|DATE:1931-04-15]
+Il direttore [prof. E. Galli|PER:Enrico Galli]
+? words | sala dei bronzi chiusa
+? meaning | lavori di manutenzione in una galleria
+
+# dev_36 | certificato | IMFellEnglish | 3
+@date 1883-06-14
+@creator Parrocchia di San Nicola
+[Parrocchia di San Nicola|ORG]
+[Trapani|LOC]
+
+Addì [quattordici giugno milleottocentottantatré|DATE:1883-06-14] fu battezzato [Carlo Bellini|PER], figlio di [Franco|PER:Franco Bellini] e di [Agnese La Rosa|PER], nato ieri. Padrino fu [Teodoro Vitale|PER].
+
+Il parroco [don Gaspare Ingrassia|PER:Gaspare Ingrassia]
+? words | battezzato in parrocchia
+? meaning | sacramento per un neonato
+
+# dev_37 | lettera | PTSerif | 1
+@date 1936-02-11
+@creator Beatrice Amato
+[Parigi|LOC], [11 febbraio 1936|DATE:1936-02-11]
+
+Cara [Teresa|PER:Teresa Bellini],
+ho affittato una stanza vicino alla [Senna|LOC] e la mattina lavoro in un laboratorio di chimica. I colleghi ridono del mio accento, ma il professore mi stima. Quando pioverà meno, andrò a vedere [Versailles|LOC].
+
+[Beatrice Amato|PER]
+? words | laboratorio di chimica
+? meaning | una scienziata all'estero
+
+# dev_38 | verbale | IMFellEnglish | 2
+@date 1926-02-08
+@creator Regia Scuola Italiana di Tunisi
+[Regia Scuola Italiana di Tunisi|ORG]
+Verbale del consiglio dei maestri, [8 febbraio 1926|DATE:1926-02-08]
+
+La direttrice [Lucia Conti|PER] descrive i danni dell'incendio. Le lezioni continueranno nella palestra e nel teatro parrocchiale. [Giorgio Falco|PER] offre il trasporto gratuito dei libri donati. Il maestro [Ferrara|PER:Antonio Ferrara] preparerà l'inventario di ciò che resta.
+? words | inventario dei libri rimasti
+? meaning | riorganizzare la didattica dopo il rogo
+
+# dev_39 | ricevuta | OldStandard | 3
+@date 1920-08-31
+@creator Salvatore Russo
+RICEVUTA
+
+Io sottoscritto [Salvatore Russo|PER] dichiaro di aver ricevuto dalla [Banca di Sicilia|ORG] la somma di lire tremila, che restituirò in dieci rate mensili con l'interesse del cinque per cento.
+
+[Susa|LOC], [31 agosto 1920|DATE:1920-08-31]
+[Salvatore Russo|PER]
+? words | dieci rate mensili con interesse
+? meaning | debito verso un istituto di credito
+
+# dev_40 | lettera | CourierPrime | 1
+@date 1937-05-04
+@creator Franco Bellini
+[Susa|LOC], [4 maggio 1937|DATE:1937-05-04]
+
+Spett. [Compagnia di Navigazione Tirrenia|ORG],
+la cassa numero dodici è arrivata aperta e mancano quattro pialle e una sega. Chiedo il rimborso del valore dichiarato. Allego la lista firmata dal vostro impiegato [Vito Amoroso|PER] a [Tunisi|LOC].
+
+[Franco Bellini|PER]
+? words | la cassa è arrivata aperta
+? meaning | richiesta di risarcimento per merce rubata

@@ -1,0 +1,15 @@
+
+Same ten letters, drawn again: share of wrong characters
+                                                  wrong
+  PTSerif, damage 1                               0.000
+  PTSerif, damage 2                               0.000
+  PTSerif, damage 3                               0.050
+  CourierPrime, damage 1                          0.000
+  CourierPrime, damage 2                          0.001
+  CourierPrime, damage 3                          0.031
+  PetitFormalScript, damage 1                     0.005
+  PetitFormalScript, damage 2                     0.010
+  PetitFormalScript, damage 3                     0.256
+  HomemadeApple, damage 1                         0.336
+  HomemadeApple, damage 2                         0.301
+  HomemadeApple, damage 3                         0.453

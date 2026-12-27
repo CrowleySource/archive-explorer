@@ -1,0 +1,104 @@
+test: 30 invented documents, 63 queries
+
+OCR: share of wrong characters
+                                                    all      light     medium      heavy
+  full image cleaning                             0.022      0.000      0.036      0.024
+    95% interval                              0.00–0.06
+  without removing long lines                     0.040      0.000      0.036      0.126
+  without removing grain                          0.198      0.000      0.037      1.000
+  without evening the background                  0.501      0.000      0.681      0.914
+  cleaning of version 1                           0.069      0.005      0.048      0.241
+  no cleaning at all                              0.556      0.000      0.766      0.985
+
+Can the OCR confidence find wrong words?
+                                                  words      wrong      share
+  low confidence                                     72         17      0.236
+  high confidence                                  1203          1      0.001
+
+Names in each document, after linking
+                                              precision     recall         F1   95% int.
+  PER                                             0.929      0.929      0.929  0.84–0.99
+  LOC                                             0.929      0.886      0.907  0.83–0.96
+  ORG                                             0.750      0.857      0.800  0.64–0.93
+  DATE                                            0.952      0.930      0.941  0.86–1.00
+    test_02 PER: found ['Morandi'], should be ['Ettore Morandi']
+    test_02 DATE: found -, should be ['1874-11']
+    test_03 LOC: found ['WI PZ'], should be -
+    test_05 PER: found ['Il Sindaco'], should be -
+    test_05 LOC: found -, should be ['Po']
+    test_06 PER: found -, should be ['Vittoria Bianchi']
+    test_06 LOC: found ['Vittoria'], should be -
+    test_10 LOC: found -, should be ['Casalmaggiore']
+    test_10 ORG: found ['Congregazione di Carità di Casalmaggiore'], should be ['Congregazione di Carità']
+    test_10 DATE: found ['1903-09'], should be ['1903-09-27']
+    test_12 LOC: found -, should be ['Messina']
+    test_12 ORG: found ['Messina'], should be -
+    test_13 ORG: found ["Ufficio d'Igiene"], should be -
+    test_14 ORG: found ['Stampa'], should be -
+    test_15 DATE: found ['1916-08'], should be ['1916-08-11']
+    test_16 ORG: found ['Ospedale Maggiore di Milano'], should be ['Ospedale Maggiore']
+    test_18 LOC: found -, should be ['Cremona']
+    test_18 ORG: found ['Camera del Lavoro di Cremona'], should be ['Camera del Lavoro']
+    test_19 LOC: found ['Spett'], should be -
+    test_22 LOC: found -, should be ['Mantova']
+    test_23 PER: found -, should be ['Cesare Pavesi']
+    test_25 PER: found ['Illustre', 'Riccardo Dell', 'Zanetti'], should be ['Emilio Zanetti', "Riccardo Dell'Acqua"]
+
+Names: F1 without one part
+                                                    PER        LOC        ORG       DATE
+  everything                                      0.929      0.907      0.800      0.941
+  language model only, no rules                   0.806      0.688      0.214      0.941
+  rules only, no language model                   0.696      0.687      0.810      0.941
+  no linking of spellings and short names         0.780      0.907      0.800      0.941
+  perfect text instead of the OCR                 0.917      0.892      0.800      1.000
+
+Do the marks 'to check' point to the mistakes?
+                                                  names      wrong      share
+  marked as doubtful                                 21          4      0.190
+  not marked                                        160         12      0.075
+
+Suggested description: share of correct values
+                                                correct   95% int.
+    test_22 type: found documento, should be avviso
+    test_29 type: found documento, should be avviso
+  type                                            0.933  0.83–1.00
+    test_10 date: found 1903-09, should be 1903-09-27
+    test_15 date: found 1916-08, should be 1916-08-11
+  date                                            0.933  0.83–1.00
+    test_10 creator: found Congregazione di Carità di Casalmaggiore, should be Congregazione di Carità
+    test_16 creator: found Ospedale Maggiore di Milano, should be Ospedale Maggiore
+    test_18 creator: found Camera del Lavoro di Cremona, should be Camera del Lavoro
+    test_23 creator: found None, should be Cesare Pavesi
+    test_25 creator: found Riccardo Dell, should be Riccardo Dell'Acqua
+  creator                                         0.833  0.70–0.93
+
+Search: mean reciprocal rank (1 = right document first)
+                                                    all      words    meaning       name      first
+  coverage + topic (used)                         0.756      1.000      0.504      0.833      0.667
+    95% interval                              0.66–0.84  1.00–1.00  0.37–0.64
+  exact words only (BM25)                         0.573      1.000      0.121      0.833      0.556
+    number of queries                                63         30         30          3
+  coverage only                                   0.717      1.000      0.422      0.833      0.635
+  topic only                                      0.713      0.978      0.501      0.181      0.635
+  without typo correction                         0.727      1.000      0.507      0.190      0.635
+    meaning: 'accordo raggiunto tra le parti' -> test_01, right one test_02: 9
+    meaning: 'elenco del personale assunto' -> test_20, right one test_03: 16
+    name: 'Clotilda Messina' -> test_18, right one test_03: 2
+    meaning: 'un padre registra la figlia appena venuta al mondo' -> test_17, right one test_06: 2
+    meaning: 'pagamento della pigione' -> test_14, right one test_07: 15
+    meaning: 'riscaldamento di un'aula scolastica' -> test_27, right one test_09: 12
+    meaning: 'sostegno alimentare ai bisognosi' -> test_09, right one test_10: 4
+    meaning: 'emigrazione in Sudamerica' -> test_10, right one test_11: not found
+    meaning: 'soccorsi dopo il terremoto' -> test_04, right one test_12: 4
+    meaning: 'spese di pubblicazione di un regolamento' -> test_02, right one test_14: 5
+    meaning: 'un soldato scrive dal fronte' -> test_16, right one test_15: 2
+    meaning: 'invalidità di un reduce' -> test_02, right one test_16: 2
+    meaning: 'sciopero per l'orario di lavoro' -> test_18, right one test_17: not found
+    meaning: 'rifiuto di un finanziamento all'azienda' -> test_23, right one test_19: 8
+    meaning: 'risultati di fine anno dei bambini' -> test_10, right one test_20: not found
+    meaning: 'concerto di beneficenza' -> test_28, right one test_22: 2
+    meaning: 'fallimento dell'impresa' -> test_27, right one test_23: 12
+    meaning: 'cattivo tempo che ritarda un viaggio per mare' -> test_11, right one test_24: 2
+    meaning: 'ricerca medica sulle paludi' -> test_13, right one test_25: 3
+    meaning: 'meccanizzazione del lavoro nei campi' -> test_10, right one test_27: 2
+    meaning: 'tournée di una cantante all'estero' -> test_23, right one test_28: 2

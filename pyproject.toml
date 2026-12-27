@@ -1,0 +1,23 @@
+[project]
+name = "archive-explorer"
+version = "2.0.0"
+description = "From scanned Italian documents to a described, searchable archive"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["browser: opens the web page in a real browser (needs: playwright install chromium)"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "S", "C90", "SIM"]
+ignore = ["B905"]  # zip() without strict: lists of different length are intended
+
+[tool.ruff.lint.mccabe]
+max-complexity = 12
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S"]
+"scripts/*" = ["S"]

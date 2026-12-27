@@ -1,0 +1,30 @@
+1000 documents
+  add one text, average                                       12 ms
+  link all names, the first time                             148 ms
+  names: 1789
+  first search after a change                                 28 ms
+  search by meaning, median                                   16 ms
+  search by exact words, median                               11 ms
+  list with a filter, median                                   4 ms
+  network, median                                              5 ms
+  accept a name: save, link again, show; median               58 ms
+  export to EAD data                                          58 ms
+  open the archive again                                      79 ms
+OCR
+  one sample scan (1240 pixels wide), median                 265 ms
+  one full A4 page at 300 dpi                               1287 ms
+5000 documents
+  add one text, average                                       12 ms
+  link all names, the first time                            2328 ms
+  names: 8251
+  first search after a change                                101 ms
+  search by meaning, median                                   59 ms
+  search by exact words, median                               32 ms
+  list with a filter, median                                  11 ms
+  network, median                                             27 ms
+  accept a name: save, link again, show; median              333 ms
+  export to EAD data                                         305 ms
+  open the archive again                                     494 ms
+OCR
+  one sample scan (1240 pixels wide), median                 266 ms
+  one full A4 page at 300 dpi                               1289 ms

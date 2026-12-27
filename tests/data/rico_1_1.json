@@ -1,0 +1,4944 @@
+{
+"classes": {
+"AccumulationRelation": [
+"OrganicProvenanceRelation"
+],
+"Activity": [
+"Event"
+],
+"ActivityDocumentationRelation": [
+"EventRelation",
+"OrganicOrFunctionalProvenanceRelation"
+],
+"ActivityType": [
+"Type"
+],
+"Agent": [
+"Thing"
+],
+"AgentControlRelation": [
+"AgentHierarchicalRelation",
+"AuthorityRelation"
+],
+"AgentHierarchicalRelation": [
+"AgentToAgentRelation"
+],
+"AgentName": [
+"Name"
+],
+"AgentTemporalRelation": [
+"AgentToAgentRelation",
+"TemporalRelation"
+],
+"AgentToAgentRelation": [
+"Relation"
+],
+"Appellation": [
+"Concept"
+],
+"AppellationRelation": [
+"Relation"
+],
+"AuthorityRelation": [
+"Relation"
+],
+"AuthorshipRelation": [
+"CreationRelation"
+],
+"CarrierExtent": [
+"Extent"
+],
+"CarrierType": [
+"Type"
+],
+"ChildRelation": [
+"DescendanceRelation"
+],
+"Concept": [
+"Thing"
+],
+"ConceptScheme": [],
+"ContentType": [
+"Type"
+],
+"Coordinates": [
+"Thing"
+],
+"CorporateBody": [
+"Group"
+],
+"CorporateBodyType": [
+"Type"
+],
+"CorrespondenceRelation": [
+"KnowingRelation"
+],
+"CreationRelation": [
+"OrganicProvenanceRelation"
+],
+"Date": [
+"Thing"
+],
+"DateType": [
+"Type"
+],
+"DemographicGroup": [
+"Type"
+],
+"DerivationRelation": [
+"InstantiationToInstantiationRelation",
+"TemporalRelation"
+],
+"DescendanceRelation": [
+"AgentTemporalRelation",
+"FamilyRelation"
+],
+"DocumentaryFormType": [
+"Type"
+],
+"Event": [
+"Thing"
+],
+"EventRelation": [
+"Relation"
+],
+"EventType": [
+"Type"
+],
+"Extent": [
+"Thing"
+],
+"ExtentType": [
+"Type"
+],
+"Family": [
+"Group"
+],
+"FamilyRelation": [
+"AgentToAgentRelation"
+],
+"FamilyType": [
+"Type"
+],
+"FunctionalEquivalenceRelation": [
+"InstantiationToInstantiationRelation"
+],
+"Group": [
+"Agent"
+],
+"GroupSubdivisionRelation": [
+"AgentHierarchicalRelation",
+"WholePartRelation"
+],
+"Identifier": [
+"Appellation"
+],
+"IdentifierType": [
+"Type"
+],
+"Instantiation": [
+"Thing"
+],
+"InstantiationExtent": [
+"Extent"
+],
+"InstantiationToInstantiationRelation": [
+"Relation"
+],
+"IntellectualPropertyRightsRelation": [
+"AuthorityRelation"
+],
+"KnowingOfRelation": [
+"AgentToAgentRelation"
+],
+"KnowingRelation": [
+"AgentToAgentRelation"
+],
+"Language": [
+"Concept"
+],
+"LeadershipRelation": [
+"AgentControlRelation"
+],
+"LegalStatus": [
+"Type"
+],
+"ManagementRelation": [
+"AuthorityRelation"
+],
+"Mandate": [
+"Rule"
+],
+"MandateRelation": [
+"RuleRelation"
+],
+"MandateType": [
+"RuleType"
+],
+"Mechanism": [
+"Agent"
+],
+"MembershipRelation": [
+"AgentToAgentRelation"
+],
+"MigrationRelation": [
+"DerivationRelation"
+],
+"Name": [
+"Appellation"
+],
+"OccupationType": [
+"ActivityType",
+"DemographicGroup"
+],
+"OrganicOrFunctionalProvenanceRelation": [
+"Relation"
+],
+"OrganicProvenanceRelation": [
+"OrganicOrFunctionalProvenanceRelation"
+],
+"OwnershipRelation": [
+"AuthorityRelation"
+],
+"PerformanceRelation": [
+"EventRelation"
+],
+"Person": [
+"Agent"
+],
+"PhysicalLocation": [
+"Thing"
+],
+"Place": [
+"Thing"
+],
+"PlaceName": [
+"Name"
+],
+"PlaceRelation": [
+"Relation"
+],
+"PlaceType": [
+"Type"
+],
+"Position": [
+"Agent"
+],
+"PositionHoldingRelation": [
+"AgentToAgentRelation"
+],
+"PositionToGroupRelation": [
+"AgentToAgentRelation"
+],
+"ProductionTechniqueType": [
+"Type"
+],
+"Proxy": [
+"Concept"
+],
+"Record": [
+"RecordResource"
+],
+"RecordPart": [
+"RecordResource"
+],
+"RecordResource": [
+"Thing"
+],
+"RecordResourceExtent": [
+"Extent"
+],
+"RecordResourceGeneticRelation": [
+"RecordResourceToRecordResourceRelation"
+],
+"RecordResourceHoldingRelation": [
+"ManagementRelation"
+],
+"RecordResourceToInstantiationRelation": [
+"Relation"
+],
+"RecordResourceToRecordResourceRelation": [
+"Relation"
+],
+"RecordSet": [
+"RecordResource"
+],
+"RecordSetType": [
+"Type"
+],
+"RecordState": [
+"Type"
+],
+"Relation": [
+"Thing"
+],
+"RepresentationType": [
+"Type"
+],
+"RoleType": [
+"Type"
+],
+"Rule": [
+"Thing"
+],
+"RuleRelation": [
+"Relation"
+],
+"RuleType": [
+"Type"
+],
+"SequentialRelation": [
+"Relation"
+],
+"SiblingRelation": [
+"FamilyRelation"
+],
+"SpouseRelation": [
+"FamilyRelation"
+],
+"StudyAtRelation": [
+"MembershipRelation"
+],
+"TeachingRelation": [
+"KnowingRelation"
+],
+"TemporalRelation": [
+"SequentialRelation"
+],
+"Thing": [],
+"Title": [
+"Name"
+],
+"TitleType": [
+"Type"
+],
+"Type": [
+"Concept"
+],
+"TypeRelation": [
+"Relation"
+],
+"UnitOfMeasurement": [
+"Concept"
+],
+"Vocabulary": [],
+"WholePartRelation": [
+"Relation"
+],
+"WorkRelation": [
+"AgentToAgentRelation"
+]
+},
+"properties": {
+"accruals": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Literal"
+]
+},
+"accrualsStatus": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Literal"
+]
+},
+"accumulationDate": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Literal"
+]
+},
+"accumulationRelation_role": {
+"domain": [
+"AccumulationRelation"
+],
+"range": [
+"AccumulationRelation"
+]
+},
+"activityDocumentationRelation_role": {
+"domain": [
+"ActivityDocumentationRelation"
+],
+"range": [
+"ActivityDocumentationRelation"
+]
+},
+"activityIsContextOfRelation": {
+"domain": [
+"Activity"
+],
+"range": [
+"AgentTemporalRelation",
+"MandateRelation"
+]
+},
+"affectsOrAffected": {
+"domain": [
+"Event"
+],
+"range": [
+"Thing"
+]
+},
+"agentControlRelation_role": {
+"domain": [
+"AgentControlRelation"
+],
+"range": [
+"AgentControlRelation"
+]
+},
+"agentHasOrHadLocation": {
+"domain": [
+"Agent"
+],
+"range": [
+"Place"
+]
+},
+"agentHierarchicalRelation_role": {
+"domain": [
+"AgentHierarchicalRelation"
+],
+"range": [
+"AgentHierarchicalRelation"
+]
+},
+"agentTemporalRelation_role": {
+"domain": [
+"AgentTemporalRelation"
+],
+"range": [
+"AgentTemporalRelation"
+]
+},
+"agentToAgentRelation_role": {
+"domain": [
+"AgentToAgentRelation"
+],
+"range": [
+"AgentToAgentRelation"
+]
+},
+"allMembersWithAccumulationDate": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Literal"
+]
+},
+"allMembersWithCreationDate": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Literal"
+]
+},
+"altimetricSystem": {
+"domain": [
+"Coordinates"
+],
+"range": [
+"Literal"
+]
+},
+"altitude": {
+"domain": [
+"Coordinates"
+],
+"range": [
+"Literal"
+]
+},
+"appellationRelation_role": {
+"domain": [
+"AppellationRelation"
+],
+"range": [
+"AppellationRelation"
+]
+},
+"asConcernsActivity": {
+"domain": [
+"AgentTemporalRelation",
+"MandateRelation"
+],
+"range": [
+"Activity"
+]
+},
+"authenticityNote": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Literal"
+]
+},
+"authorityRelation_role": {
+"domain": [
+"AuthorityRelation"
+],
+"range": [
+"AuthorityRelation"
+]
+},
+"authorizedBy": {
+"domain": [
+"Agent"
+],
+"range": [
+"Mandate"
+]
+},
+"authorizes": {
+"domain": [
+"Mandate"
+],
+"range": [
+"Agent"
+]
+},
+"authorizingAgent": {
+"domain": [
+"MandateRelation"
+],
+"range": [
+"Agent"
+]
+},
+"authorizingMandate": {
+"domain": [
+"Agent"
+],
+"range": [
+"Literal"
+]
+},
+"authorshipRelation_role": {
+"domain": [
+"AuthorshipRelation"
+],
+"range": [
+"AuthorshipRelation"
+]
+},
+"beginningDate": {
+"domain": [
+"Thing"
+],
+"range": [
+"Literal"
+]
+},
+"birthDate": {
+"domain": [
+"Person"
+],
+"range": [
+"Literal"
+]
+},
+"broader": {
+"domain": [],
+"range": []
+},
+"carrierExtent": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Literal"
+]
+},
+"childRelation_role": {
+"domain": [
+"ChildRelation"
+],
+"range": [
+"ChildRelation"
+]
+},
+"classification": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Literal"
+]
+},
+"conditionsOfAccess": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Literal"
+]
+},
+"conditionsOfUse": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Literal"
+]
+},
+"contained": {
+"domain": [
+"Place"
+],
+"range": [
+"Place"
+]
+},
+"containsOrContained": {
+"domain": [
+"Place"
+],
+"range": [
+"Place"
+]
+},
+"containsTransitive": {
+"domain": [
+"Place"
+],
+"range": [
+"Place"
+]
+},
+"correspondenceRelation_role": {
+"domain": [
+"CorrespondenceRelation"
+],
+"range": [
+"CorrespondenceRelation"
+]
+},
+"creationDate": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Literal"
+]
+},
+"creationRelation_role": {
+"domain": [
+"CreationRelation"
+],
+"range": [
+"CreationRelation"
+]
+},
+"creationWithRole": {
+"domain": [
+"CreationRelation"
+],
+"range": [
+"RoleType"
+]
+},
+"date": {
+"domain": [
+"Thing"
+],
+"range": [
+"Literal"
+]
+},
+"dateQualifier": {
+"domain": [
+"Date"
+],
+"range": [
+"Literal"
+]
+},
+"deathDate": {
+"domain": [
+"Person"
+],
+"range": [
+"Literal"
+]
+},
+"derivationDate": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Literal"
+]
+},
+"derivationRelation_role": {
+"domain": [
+"DerivationRelation"
+],
+"range": [
+"DerivationRelation"
+]
+},
+"descendanceRelation_role": {
+"domain": [
+"DescendanceRelation"
+],
+"range": [
+"DescendanceRelation"
+]
+},
+"describesOrDescribed": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Thing"
+]
+},
+"destructionDate": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Literal"
+]
+},
+"directlyContains": {
+"domain": [
+"Place"
+],
+"range": [
+"Place"
+]
+},
+"directlyFollowsInSequence": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"directlyFollowsProxyInSequence": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Proxy"
+]
+},
+"directlyIncludes": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Record",
+"RecordSet"
+]
+},
+"directlyIncludesProxy": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Proxy"
+]
+},
+"directlyPrecedesInSequence": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"directlyPrecedesProxyInSequence": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Proxy"
+]
+},
+"documentedBy": {
+"domain": [
+"Activity"
+],
+"range": [
+"Instantiation",
+"RecordResource"
+]
+},
+"documents": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Activity"
+]
+},
+"endDate": {
+"domain": [
+"Thing"
+],
+"range": [
+"Literal"
+]
+},
+"eventRelation_role": {
+"domain": [
+"EventRelation"
+],
+"range": [
+"EventRelation"
+]
+},
+"evidences": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Relation"
+]
+},
+"existsOrExistedIn": {
+"domain": [
+"Position"
+],
+"range": [
+"Group"
+]
+},
+"expressedDate": {
+"domain": [
+"Date"
+],
+"range": [
+"Literal"
+]
+},
+"expressesOrExpressed": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Rule"
+]
+},
+"familyRelation_role": {
+"domain": [
+"FamilyRelation"
+],
+"range": [
+"FamilyRelation"
+]
+},
+"followedInSequence": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"followsInSequenceTransitive": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"followsInTime": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"followsOrFollowed": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"followsProxyInSequence": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Proxy"
+]
+},
+"functionalEquivalenceRelation_role": {
+"domain": [
+"FunctionalEquivalenceRelation"
+],
+"range": [
+"FunctionalEquivalenceRelation"
+]
+},
+"generalDescription": {
+"domain": [
+"Thing"
+],
+"range": [
+"Literal"
+]
+},
+"geodesicSystem": {
+"domain": [
+"Coordinates"
+],
+"range": [
+"Literal"
+]
+},
+"geographicalCoordinates": {
+"domain": [
+"Place"
+],
+"range": [
+"Literal"
+]
+},
+"groupSubdivisionRelation_role": {
+"domain": [
+"GroupSubdivisionRelation"
+],
+"range": [
+"GroupSubdivisionRelation"
+]
+},
+"hadComponent": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Instantiation"
+]
+},
+"hadConstituent": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"hadPart": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"hadSubdivision": {
+"domain": [
+"Group"
+],
+"range": [
+"Group"
+]
+},
+"hadSubevent": {
+"domain": [
+"Event"
+],
+"range": [
+"Event"
+]
+},
+"hadSubordinate": {
+"domain": [
+"Agent"
+],
+"range": [
+"Agent"
+]
+},
+"hasAccumulationDate": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Date"
+]
+},
+"hasAccumulator": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Agent"
+]
+},
+"hasActivityType": {
+"domain": [
+"Activity"
+],
+"range": [
+"ActivityType"
+]
+},
+"hasAddressee": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Agent"
+]
+},
+"hasAncestor": {
+"domain": [
+"Person"
+],
+"range": [
+"Person"
+]
+},
+"hasAuthor": {
+"domain": [
+"Record"
+],
+"range": [
+"Group",
+"Person",
+"Position"
+]
+},
+"hasBeginningDate": {
+"domain": [
+"Thing"
+],
+"range": [
+"Date"
+]
+},
+"hasBirthDate": {
+"domain": [
+"Person"
+],
+"range": [
+"Date"
+]
+},
+"hasBirthPlace": {
+"domain": [
+"Person"
+],
+"range": [
+"Place"
+]
+},
+"hasCarrierType": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"CarrierType"
+]
+},
+"hasChild": {
+"domain": [
+"Person"
+],
+"range": [
+"Person"
+]
+},
+"hasCollector": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Agent"
+]
+},
+"hasComponentTransitive": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Instantiation"
+]
+},
+"hasConstituentProxy": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Proxy"
+]
+},
+"hasConstituentTransitive": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"hasContentOfType": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"ContentType"
+]
+},
+"hasContentWhichMainlyRepresents": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Thing"
+]
+},
+"hasContentWhichRepresents": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Thing"
+]
+},
+"hasCopy": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"RecordResource"
+]
+},
+"hasCreationDate": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Date"
+]
+},
+"hasCreator": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Agent"
+]
+},
+"hasDateType": {
+"domain": [
+"Date"
+],
+"range": [
+"DateType"
+]
+},
+"hasDeathDate": {
+"domain": [
+"Person"
+],
+"range": [
+"Date"
+]
+},
+"hasDeathPlace": {
+"domain": [
+"Person"
+],
+"range": [
+"Place"
+]
+},
+"hasDerivationDate": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Date"
+]
+},
+"hasDescendant": {
+"domain": [
+"Person"
+],
+"range": [
+"Person"
+]
+},
+"hasDestructionDate": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Date"
+]
+},
+"hasDirectComponent": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Instantiation"
+]
+},
+"hasDirectConstituent": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"hasDirectConstituentProxy": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Proxy"
+]
+},
+"hasDirectPart": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"hasDirectSubdivision": {
+"domain": [
+"Group"
+],
+"range": [
+"Group"
+]
+},
+"hasDirectSubevent": {
+"domain": [
+"Event"
+],
+"range": [
+"Event"
+]
+},
+"hasDirectSubordinate": {
+"domain": [
+"Agent"
+],
+"range": [
+"Agent"
+]
+},
+"hasDocumentaryFormType": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"DocumentaryFormType"
+]
+},
+"hasDraft": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"hasEndDate": {
+"domain": [
+"Thing"
+],
+"range": [
+"Date"
+]
+},
+"hasEventType": {
+"domain": [
+"Event"
+],
+"range": [
+"EventType"
+]
+},
+"hasExtent": {
+"domain": [
+"Thing"
+],
+"range": [
+"Extent"
+]
+},
+"hasExtentType": {
+"domain": [
+"Extent"
+],
+"range": [
+"ExtentType"
+]
+},
+"hasFamilyAssociationWith": {
+"domain": [
+"Person"
+],
+"range": [
+"Person"
+]
+},
+"hasFamilyType": {
+"domain": [
+"Family"
+],
+"range": [
+"FamilyType"
+]
+},
+"hasGeneticLinkToRecordResource": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"RecordResource"
+]
+},
+"hasIdentifierType": {
+"domain": [
+"Identifier"
+],
+"range": [
+"IdentifierType"
+]
+},
+"hasMigrationDate": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Date"
+]
+},
+"hasModificationDate": {
+"domain": [
+"Thing"
+],
+"range": [
+"Date"
+]
+},
+"hasOrHadAgentName": {
+"domain": [
+"Agent"
+],
+"range": [
+"AgentName"
+]
+},
+"hasOrHadAllMembersWithAccumulationDate": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Date"
+]
+},
+"hasOrHadAllMembersWithContentType": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"ContentType"
+]
+},
+"hasOrHadAllMembersWithCreationDate": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Date"
+]
+},
+"hasOrHadAllMembersWithDocumentaryFormType": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"DocumentaryFormType"
+]
+},
+"hasOrHadAllMembersWithLanguage": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Language"
+]
+},
+"hasOrHadAllMembersWithLegalStatus": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"LegalStatus"
+]
+},
+"hasOrHadAllMembersWithMainSubject": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Thing"
+]
+},
+"hasOrHadAllMembersWithRecordState": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"RecordState"
+]
+},
+"hasOrHadAllMembersWithSubject": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Thing"
+]
+},
+"hasOrHadAllMembersWithType": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Type"
+]
+},
+"hasOrHadAnalogueInstantiation": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Instantiation"
+]
+},
+"hasOrHadAppellation": {
+"domain": [
+"Thing"
+],
+"range": [
+"Appellation"
+]
+},
+"hasOrHadAuthorityOver": {
+"domain": [
+"Agent"
+],
+"range": [
+"Thing"
+]
+},
+"hasOrHadComponent": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Instantiation"
+]
+},
+"hasOrHadConstituent": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"hasOrHadController": {
+"domain": [
+"Agent"
+],
+"range": [
+"Agent"
+]
+},
+"hasOrHadCoordinates": {
+"domain": [
+"PhysicalLocation"
+],
+"range": [
+"Coordinates"
+]
+},
+"hasOrHadCorporateBodyType": {
+"domain": [
+"CorporateBody"
+],
+"range": [
+"CorporateBodyType"
+]
+},
+"hasOrHadCorrespondent": {
+"domain": [
+"Person"
+],
+"range": [
+"Person"
+]
+},
+"hasOrHadDemographicGroup": {
+"domain": [
+"Group",
+"Person"
+],
+"range": [
+"DemographicGroup"
+]
+},
+"hasOrHadDerivedInstantiation": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Instantiation"
+]
+},
+"hasOrHadDigitalInstantiation": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Instantiation"
+]
+},
+"hasOrHadEmployer": {
+"domain": [
+"Person"
+],
+"range": [
+"CorporateBody",
+"Person"
+]
+},
+"hasOrHadHolder": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Agent"
+]
+},
+"hasOrHadIdentifier": {
+"domain": [
+"Thing"
+],
+"range": [
+"Identifier"
+]
+},
+"hasOrHadInstantiation": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Instantiation"
+]
+},
+"hasOrHadIntellectualPropertyRightsHolder": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Group",
+"Person",
+"Position"
+]
+},
+"hasOrHadJurisdiction": {
+"domain": [
+"Agent"
+],
+"range": [
+"Place"
+]
+},
+"hasOrHadLanguage": {
+"domain": [
+"Agent",
+"Record",
+"RecordPart"
+],
+"range": [
+"Language"
+]
+},
+"hasOrHadLeader": {
+"domain": [
+"Group"
+],
+"range": [
+"Person"
+]
+},
+"hasOrHadLegalStatus": {
+"domain": [
+"Agent",
+"Record",
+"RecordPart"
+],
+"range": [
+"LegalStatus"
+]
+},
+"hasOrHadLocation": {
+"domain": [
+"Thing"
+],
+"range": [
+"Place"
+]
+},
+"hasOrHadMainSubject": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Thing"
+]
+},
+"hasOrHadManager": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Agent"
+]
+},
+"hasOrHadMandateType": {
+"domain": [
+"Mandate"
+],
+"range": [
+"MandateType"
+]
+},
+"hasOrHadMember": {
+"domain": [
+"Group"
+],
+"range": [
+"Person"
+]
+},
+"hasOrHadMostMembersWithAccumulationDate": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Date"
+]
+},
+"hasOrHadMostMembersWithCreationDate": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Date"
+]
+},
+"hasOrHadName": {
+"domain": [
+"Thing"
+],
+"range": [
+"Name"
+]
+},
+"hasOrHadOccupationOfType": {
+"domain": [
+"Person"
+],
+"range": [
+"OccupationType"
+]
+},
+"hasOrHadOwner": {
+"domain": [
+"Thing"
+],
+"range": [
+"Group",
+"Person",
+"Position"
+]
+},
+"hasOrHadPart": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"hasOrHadParticipant": {
+"domain": [
+"Event"
+],
+"range": [
+"Thing"
+]
+},
+"hasOrHadPhysicalLocation": {
+"domain": [
+"Place"
+],
+"range": [
+"PhysicalLocation"
+]
+},
+"hasOrHadPlaceName": {
+"domain": [
+"Place"
+],
+"range": [
+"PlaceName"
+]
+},
+"hasOrHadPlaceType": {
+"domain": [
+"Place"
+],
+"range": [
+"PlaceType"
+]
+},
+"hasOrHadPosition": {
+"domain": [
+"Group"
+],
+"range": [
+"Position"
+]
+},
+"hasOrHadRuleType": {
+"domain": [
+"Rule"
+],
+"range": [
+"RuleType"
+]
+},
+"hasOrHadSomeMembersWhoseContentMainlyRepresents": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Thing"
+]
+},
+"hasOrHadSomeMembersWhoseContentRepresents": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Thing"
+]
+},
+"hasOrHadSomeMembersWithAccumulationDate": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Date"
+]
+},
+"hasOrHadSomeMembersWithContentType": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"ContentType"
+]
+},
+"hasOrHadSomeMembersWithCreationDate": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Date"
+]
+},
+"hasOrHadSomeMembersWithDocumentaryFormType": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"DocumentaryFormType"
+]
+},
+"hasOrHadSomeMembersWithLanguage": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Language"
+]
+},
+"hasOrHadSomeMembersWithLegalStatus": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"LegalStatus"
+]
+},
+"hasOrHadSomeMembersWithMainSubject": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Thing"
+]
+},
+"hasOrHadSomeMembersWithRecordState": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"RecordState"
+]
+},
+"hasOrHadSomeMembersWithSubject": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Thing"
+]
+},
+"hasOrHadSomeMembersWithType": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Type"
+]
+},
+"hasOrHadSpouse": {
+"domain": [
+"Person"
+],
+"range": [
+"Person"
+]
+},
+"hasOrHadStudent": {
+"domain": [
+"Person"
+],
+"range": [
+"Person"
+]
+},
+"hasOrHadSubdivision": {
+"domain": [
+"Group"
+],
+"range": [
+"Group"
+]
+},
+"hasOrHadSubevent": {
+"domain": [
+"Event"
+],
+"range": [
+"Event"
+]
+},
+"hasOrHadSubject": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Thing"
+]
+},
+"hasOrHadSubordinate": {
+"domain": [
+"Agent"
+],
+"range": [
+"Agent"
+]
+},
+"hasOrHadTeacher": {
+"domain": [
+"Person"
+],
+"range": [
+"Person"
+]
+},
+"hasOrHadTitle": {
+"domain": [
+"Instantiation",
+"RecordResource",
+"Rule"
+],
+"range": [
+"Title"
+]
+},
+"hasOrHadType": {
+"domain": [
+"Thing"
+],
+"range": [
+"Type"
+]
+},
+"hasOrHadWorkRelationWith": {
+"domain": [
+"Agent"
+],
+"range": [
+"Agent"
+]
+},
+"hasOrganicOrFunctionalProvenance": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Activity",
+"Agent"
+]
+},
+"hasOrganicProvenance": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Agent"
+]
+},
+"hasOrganicProvenanceDate": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Date"
+]
+},
+"hasOriginal": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"hasPartTransitive": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"hasProductionTechniqueType": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"ProductionTechniqueType"
+]
+},
+"hasProxy": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Proxy"
+]
+},
+"hasPublicationDate": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Date"
+]
+},
+"hasPublisher": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Agent"
+]
+},
+"hasReceiver": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Agent"
+]
+},
+"hasRecordSetType": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"RecordSetType"
+]
+},
+"hasRecordState": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"RecordState"
+]
+},
+"hasReply": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"RecordResource"
+]
+},
+"hasRepresentationType": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"RepresentationType"
+]
+},
+"hasSender": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Agent"
+]
+},
+"hasSibling": {
+"domain": [
+"Person"
+],
+"range": [
+"Person"
+]
+},
+"hasSubdivisionTransitive": {
+"domain": [
+"Group"
+],
+"range": [
+"Group"
+]
+},
+"hasSubeventTransitive": {
+"domain": [
+"Event"
+],
+"range": [
+"Event"
+]
+},
+"hasSubordinateTransitive": {
+"domain": [
+"Agent"
+],
+"range": [
+"Agent"
+]
+},
+"hasSuccessor": {
+"domain": [
+"Agent"
+],
+"range": [
+"Agent"
+]
+},
+"hasTitleType": {
+"domain": [
+"Title"
+],
+"range": [
+"TitleType"
+]
+},
+"hasTopConcept": {
+"domain": [],
+"range": []
+},
+"hasUnitOfMeasurement": {
+"domain": [
+"Extent"
+],
+"range": [
+"UnitOfMeasurement"
+]
+},
+"hasWithin": {
+"domain": [
+"Date"
+],
+"range": [
+"Date"
+]
+},
+"height": {
+"domain": [
+"Thing"
+],
+"range": [
+"Literal"
+]
+},
+"history": {
+"domain": [
+"Agent",
+"Event",
+"Instantiation",
+"Place",
+"RecordResource",
+"Rule"
+],
+"range": [
+"Literal"
+]
+},
+"identifier": {
+"domain": [
+"Thing"
+],
+"range": [
+"Literal"
+]
+},
+"inScheme": {
+"domain": [],
+"range": []
+},
+"included": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Record",
+"RecordSet"
+]
+},
+"includesOrIncluded": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Record",
+"RecordSet"
+]
+},
+"includesProxy": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Proxy"
+]
+},
+"includesTransitive": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Record",
+"RecordSet"
+]
+},
+"instantiationExtent": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Literal"
+]
+},
+"instantiationStructure": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Literal"
+]
+},
+"instantiationToInstantiationRelation_role": {
+"domain": [
+"InstantiationToInstantiationRelation"
+],
+"range": [
+"InstantiationToInstantiationRelation"
+]
+},
+"integrityNote": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Literal"
+]
+},
+"intellectualPropertyRightsRelation_role": {
+"domain": [
+"IntellectualPropertyRightsRelation"
+],
+"range": [
+"IntellectualPropertyRightsRelation"
+]
+},
+"intersects": {
+"domain": [
+"Date"
+],
+"range": [
+"Date"
+]
+},
+"isAccumulationDateOf": {
+"domain": [
+"Date"
+],
+"range": [
+"Instantiation",
+"RecordResource"
+]
+},
+"isAccumulatorOf": {
+"domain": [
+"Agent"
+],
+"range": [
+"Instantiation",
+"RecordResource"
+]
+},
+"isActivityTypeOf": {
+"domain": [
+"ActivityType"
+],
+"range": [
+"Activity"
+]
+},
+"isAddresseeOf": {
+"domain": [
+"Agent"
+],
+"range": [
+"Instantiation",
+"RecordResource"
+]
+},
+"isAgentAssociatedWithAgent": {
+"domain": [
+"Agent"
+],
+"range": [
+"Agent"
+]
+},
+"isAgentAssociatedWithPlace": {
+"domain": [
+"Agent"
+],
+"range": [
+"Place"
+]
+},
+"isAssociatedWithDate": {
+"domain": [
+"Thing"
+],
+"range": [
+"Date"
+]
+},
+"isAssociatedWithEvent": {
+"domain": [
+"Thing"
+],
+"range": [
+"Event"
+]
+},
+"isAssociatedWithPlace": {
+"domain": [
+"Thing"
+],
+"range": [
+"Place"
+]
+},
+"isAssociatedWithRule": {
+"domain": [
+"Thing"
+],
+"range": [
+"Rule"
+]
+},
+"isAuthorOf": {
+"domain": [
+"Group",
+"Person",
+"Position"
+],
+"range": [
+"Record"
+]
+},
+"isAuthorizingAgentInMandateRelation": {
+"domain": [
+"Agent"
+],
+"range": [
+"MandateRelation"
+]
+},
+"isBeginningDateOf": {
+"domain": [
+"Date"
+],
+"range": [
+"Thing"
+]
+},
+"isBirthDateOf": {
+"domain": [
+"Date"
+],
+"range": [
+"Person"
+]
+},
+"isBirthPlaceOf": {
+"domain": [
+"Place"
+],
+"range": [
+"Person"
+]
+},
+"isCarrierTypeOf": {
+"domain": [
+"CarrierType"
+],
+"range": [
+"Instantiation"
+]
+},
+"isChildOf": {
+"domain": [
+"Person"
+],
+"range": [
+"Person"
+]
+},
+"isCollectorOf": {
+"domain": [
+"Agent"
+],
+"range": [
+"Instantiation",
+"RecordResource"
+]
+},
+"isComponentOfTransitive": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Instantiation"
+]
+},
+"isConstituentOfProxy": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Proxy"
+]
+},
+"isConstituentOfTransitive": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"isContainedByTransitive": {
+"domain": [
+"Place"
+],
+"range": [
+"Place"
+]
+},
+"isContentTypeOf": {
+"domain": [
+"ContentType"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"isCopyOf": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"RecordResource"
+]
+},
+"isCreationDateOf": {
+"domain": [
+"Date"
+],
+"range": [
+"Instantiation",
+"RecordResource"
+]
+},
+"isCreatorOf": {
+"domain": [
+"Agent"
+],
+"range": [
+"Instantiation",
+"RecordResource"
+]
+},
+"isDateAssociatedWith": {
+"domain": [
+"Date"
+],
+"range": [
+"Thing"
+]
+},
+"isDateAssociatedWithRelation": {
+"domain": [
+"Date"
+],
+"range": [
+"Relation"
+]
+},
+"isDateOfOccurrenceOf": {
+"domain": [
+"Date"
+],
+"range": [
+"Event"
+]
+},
+"isDateTypeOf": {
+"domain": [
+"DateType"
+],
+"range": [
+"Date"
+]
+},
+"isDeathDateOf": {
+"domain": [
+"Date"
+],
+"range": [
+"Person"
+]
+},
+"isDeathPlaceOf": {
+"domain": [
+"Place"
+],
+"range": [
+"Person"
+]
+},
+"isDerivationDateOf": {
+"domain": [
+"Date"
+],
+"range": [
+"Instantiation"
+]
+},
+"isDestructionDateOf": {
+"domain": [
+"Date"
+],
+"range": [
+"Instantiation",
+"RecordResource"
+]
+},
+"isDirectComponentOf": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Instantiation"
+]
+},
+"isDirectConstituentOf": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"isDirectConstituentOfProxy": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Proxy"
+]
+},
+"isDirectPartOf": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"isDirectSubdivisionOf": {
+"domain": [
+"Group"
+],
+"range": [
+"Group"
+]
+},
+"isDirectSubeventOf": {
+"domain": [
+"Event"
+],
+"range": [
+"Event"
+]
+},
+"isDirectSubordinateTo": {
+"domain": [
+"Agent"
+],
+"range": [
+"Agent"
+]
+},
+"isDirectlyContainedBy": {
+"domain": [
+"Place"
+],
+"range": [
+"Place"
+]
+},
+"isDirectlyIncludedIn": {
+"domain": [
+"Record",
+"RecordSet"
+],
+"range": [
+"RecordSet"
+]
+},
+"isDirectlyIncludedInProxy": {
+"domain": [
+"Record",
+"RecordSet"
+],
+"range": [
+"Proxy"
+]
+},
+"isDocumentaryFormTypeOf": {
+"domain": [
+"DocumentaryFormType"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"isDraftOf": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"isEndDateOf": {
+"domain": [
+"Date"
+],
+"range": [
+"Thing"
+]
+},
+"isEquivalentTo": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"isEventAssociatedWith": {
+"domain": [
+"Event"
+],
+"range": [
+"Thing"
+]
+},
+"isEventTypeOf": {
+"domain": [
+"EventType"
+],
+"range": [
+"Event"
+]
+},
+"isEvidencedBy": {
+"domain": [
+"Relation"
+],
+"range": [
+"RecordResource"
+]
+},
+"isExtentOf": {
+"domain": [
+"Extent"
+],
+"range": [
+"Thing"
+]
+},
+"isExtentTypeOf": {
+"domain": [
+"ExtentType"
+],
+"range": [
+"Extent"
+]
+},
+"isFamilyTypeOf": {
+"domain": [
+"FamilyType"
+],
+"range": [
+"Family"
+]
+},
+"isFromUseDateOf": {
+"domain": [
+"Date"
+],
+"range": [
+"Appellation"
+]
+},
+"isFunctionallyEquivalentTo": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Instantiation"
+]
+},
+"isIdentifierTypeOf": {
+"domain": [
+"IdentifierType"
+],
+"range": [
+"Identifier"
+]
+},
+"isIncludedInProxy": {
+"domain": [
+"Record",
+"RecordSet"
+],
+"range": [
+"Proxy"
+]
+},
+"isIncludedInTransitive": {
+"domain": [
+"Record",
+"RecordSet"
+],
+"range": [
+"RecordSet"
+]
+},
+"isInstantiationAssociatedWithInstantiation": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Instantiation"
+]
+},
+"isLastUpdateDateOf": {
+"domain": [
+"Date"
+],
+"range": [
+"Thing"
+]
+},
+"isMainThingRepresentedByContentOf": {
+"domain": [
+"Thing"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"isMigrationDateOf": {
+"domain": [
+"Date"
+],
+"range": [
+"Instantiation"
+]
+},
+"isModificationDateOf": {
+"domain": [
+"Date"
+],
+"range": [
+"Thing"
+]
+},
+"isOrWasAccumulationDateOfAllMembersOf": {
+"domain": [
+"Date"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasAccumulationDateOfMostMembersOf": {
+"domain": [
+"Date"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasAccumulationDateOfSomeMembersOf": {
+"domain": [
+"Date"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasActiveAtDate": {
+"domain": [
+"Agent"
+],
+"range": [
+"Date"
+]
+},
+"isOrWasActivityDateOf": {
+"domain": [
+"Date"
+],
+"range": [
+"Agent"
+]
+},
+"isOrWasAdjacentTo": {
+"domain": [
+"Place"
+],
+"range": [
+"Place"
+]
+},
+"isOrWasAffectedBy": {
+"domain": [
+"Thing"
+],
+"range": [
+"Event"
+]
+},
+"isOrWasAgentNameOf": {
+"domain": [
+"AgentName"
+],
+"range": [
+"Agent"
+]
+},
+"isOrWasAnalogueInstantiationOf": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"RecordResource"
+]
+},
+"isOrWasAppellationOf": {
+"domain": [
+"Appellation"
+],
+"range": [
+"Thing"
+]
+},
+"isOrWasAttendedByStudent": {
+"domain": [
+"Group"
+],
+"range": [
+"Person"
+]
+},
+"isOrWasComponentOf": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Instantiation"
+]
+},
+"isOrWasConstituentOf": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"isOrWasContainedBy": {
+"domain": [
+"Place"
+],
+"range": [
+"Place"
+]
+},
+"isOrWasContentTypeOfAllMembersOf": {
+"domain": [
+"ContentType"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasContentTypeOfSomeMembersOf": {
+"domain": [
+"ContentType"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasControllerOf": {
+"domain": [
+"Agent"
+],
+"range": [
+"Agent"
+]
+},
+"isOrWasCoordinatesOf": {
+"domain": [
+"Coordinates"
+],
+"range": [
+"PhysicalLocation"
+]
+},
+"isOrWasCorporateBodyTypeOf": {
+"domain": [
+"CorporateBodyType"
+],
+"range": [
+"CorporateBody"
+]
+},
+"isOrWasCreationDateOfAllMembersOf": {
+"domain": [
+"Date"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasCreationDateOfMostMembersOf": {
+"domain": [
+"Date"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasCreationDateOfSomeMembersOf": {
+"domain": [
+"Date"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasDemographicGroupOf": {
+"domain": [
+"DemographicGroup"
+],
+"range": [
+"Group",
+"Person"
+]
+},
+"isOrWasDerivedFromInstantiation": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Instantiation"
+]
+},
+"isOrWasDescribedBy": {
+"domain": [
+"Thing"
+],
+"range": [
+"RecordResource"
+]
+},
+"isOrWasDigitalInstantiationOf": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"RecordResource"
+]
+},
+"isOrWasDocumentaryFormTypeOfAllMembersOf": {
+"domain": [
+"DocumentaryFormType"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasDocumentaryFormTypeOfSomeMembersOf": {
+"domain": [
+"DocumentaryFormType"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasEmployerOf": {
+"domain": [
+"CorporateBody",
+"Person"
+],
+"range": [
+"Person"
+]
+},
+"isOrWasEnforcedBy": {
+"domain": [
+"Rule"
+],
+"range": [
+"Agent"
+]
+},
+"isOrWasExpressedBy": {
+"domain": [
+"Rule"
+],
+"range": [
+"RecordResource"
+]
+},
+"isOrWasHolderOf": {
+"domain": [
+"Agent"
+],
+"range": [
+"Instantiation",
+"RecordResource"
+]
+},
+"isOrWasHolderOfIntellectualPropertyRightsOf": {
+"domain": [
+"Group",
+"Person",
+"Position"
+],
+"range": [
+"Instantiation",
+"RecordResource"
+]
+},
+"isOrWasIdentifierOf": {
+"domain": [
+"Identifier"
+],
+"range": [
+"Thing"
+]
+},
+"isOrWasIncludedIn": {
+"domain": [
+"Record",
+"RecordSet"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasInstantiationOf": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"RecordResource"
+]
+},
+"isOrWasJurisdictionOf": {
+"domain": [
+"Place"
+],
+"range": [
+"Agent"
+]
+},
+"isOrWasLanguageOf": {
+"domain": [
+"Language"
+],
+"range": [
+"Agent",
+"Record",
+"RecordPart"
+]
+},
+"isOrWasLanguageOfAllMembersOf": {
+"domain": [
+"Language"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasLanguageOfSomeMembersOf": {
+"domain": [
+"Language"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasLeaderOf": {
+"domain": [
+"Person"
+],
+"range": [
+"Group"
+]
+},
+"isOrWasLegalStatusOf": {
+"domain": [
+"LegalStatus"
+],
+"range": [
+"Agent",
+"Record",
+"RecordPart"
+]
+},
+"isOrWasLegalStatusOfAllMembersOf": {
+"domain": [
+"LegalStatus"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasLegalStatusOfSomeMembersOf": {
+"domain": [
+"LegalStatus"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasLocationOf": {
+"domain": [
+"Place"
+],
+"range": [
+"Thing"
+]
+},
+"isOrWasLocationOfAgent": {
+"domain": [
+"Place"
+],
+"range": [
+"Agent"
+]
+},
+"isOrWasMainSubjectOf": {
+"domain": [
+"Thing"
+],
+"range": [
+"RecordResource"
+]
+},
+"isOrWasMainSubjectOfAllMembersOf": {
+"domain": [
+"Thing"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasMainSubjectOfSomeMembersOf": {
+"domain": [
+"Thing"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasMainThingRepresentedByContentOfSomeMembersOf": {
+"domain": [
+"Thing"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasManagerOf": {
+"domain": [
+"Agent"
+],
+"range": [
+"Instantiation",
+"RecordResource"
+]
+},
+"isOrWasMandateTypeOf": {
+"domain": [
+"MandateType"
+],
+"range": [
+"Mandate"
+]
+},
+"isOrWasMemberOf": {
+"domain": [
+"Person"
+],
+"range": [
+"Group"
+]
+},
+"isOrWasNameOf": {
+"domain": [
+"Name"
+],
+"range": [
+"Thing"
+]
+},
+"isOrWasOccupationTypeOf": {
+"domain": [
+"OccupationType"
+],
+"range": [
+"Person"
+]
+},
+"isOrWasOccupiedBy": {
+"domain": [
+"Position"
+],
+"range": [
+"Person"
+]
+},
+"isOrWasOwnerOf": {
+"domain": [
+"Group",
+"Person",
+"Position"
+],
+"range": [
+"Thing"
+]
+},
+"isOrWasPartOf": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"isOrWasParticipantIn": {
+"domain": [
+"Thing"
+],
+"range": [
+"Event"
+]
+},
+"isOrWasPerformedBy": {
+"domain": [
+"Activity"
+],
+"range": [
+"Agent"
+]
+},
+"isOrWasPhysicalLocationOf": {
+"domain": [
+"PhysicalLocation"
+],
+"range": [
+"Place"
+]
+},
+"isOrWasPlaceNameOf": {
+"domain": [
+"PlaceName"
+],
+"range": [
+"Place"
+]
+},
+"isOrWasPlaceTypeOf": {
+"domain": [
+"PlaceType"
+],
+"range": [
+"Place"
+]
+},
+"isOrWasRecordStateOfAllMembersOf": {
+"domain": [
+"RecordState"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasRecordStateOfSomeMembersOf": {
+"domain": [
+"RecordState"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasRegulatedBy": {
+"domain": [
+"Thing"
+],
+"range": [
+"Rule"
+]
+},
+"isOrWasRepresentedByContentOfSomeMembersOf": {
+"domain": [
+"Thing"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasResponsibleForEnforcing": {
+"domain": [
+"Agent"
+],
+"range": [
+"Rule"
+]
+},
+"isOrWasRuleTypeOf": {
+"domain": [
+"RuleType"
+],
+"range": [
+"Rule"
+]
+},
+"isOrWasSubdivisionOf": {
+"domain": [
+"Group"
+],
+"range": [
+"Group"
+]
+},
+"isOrWasSubeventOf": {
+"domain": [
+"Event"
+],
+"range": [
+"Event"
+]
+},
+"isOrWasSubjectOf": {
+"domain": [
+"Thing"
+],
+"range": [
+"RecordResource"
+]
+},
+"isOrWasSubjectOfAllMembersOf": {
+"domain": [
+"Thing"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasSubjectOfSomeMembersOf": {
+"domain": [
+"Thing"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasSubordinateTo": {
+"domain": [
+"Agent"
+],
+"range": [
+"Agent"
+]
+},
+"isOrWasTitleOf": {
+"domain": [
+"Title"
+],
+"range": [
+"Instantiation",
+"RecordResource",
+"Rule"
+]
+},
+"isOrWasTypeOf": {
+"domain": [
+"Type"
+],
+"range": [
+"Thing"
+]
+},
+"isOrWasTypeOfAllMembersOf": {
+"domain": [
+"Type"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasTypeOfSomeMembersOf": {
+"domain": [
+"Type"
+],
+"range": [
+"RecordSet"
+]
+},
+"isOrWasUnderAuthorityOf": {
+"domain": [
+"Thing"
+],
+"range": [
+"Agent"
+]
+},
+"isOrganicOrFunctionalProvenanceOf": {
+"domain": [
+"Activity",
+"Agent"
+],
+"range": [
+"Instantiation",
+"RecordResource"
+]
+},
+"isOrganicProvenanceDateOf": {
+"domain": [
+"Date"
+],
+"range": [
+"Instantiation",
+"RecordResource"
+]
+},
+"isOrganicProvenanceOf": {
+"domain": [
+"Agent"
+],
+"range": [
+"Instantiation",
+"RecordResource"
+]
+},
+"isOriginalOf": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"isPartOfTransitive": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"isPlaceAssociatedWith": {
+"domain": [
+"Place"
+],
+"range": [
+"Thing"
+]
+},
+"isPlaceAssociatedWithAgent": {
+"domain": [
+"Place"
+],
+"range": [
+"Agent"
+]
+},
+"isProductionTechniqueTypeOf": {
+"domain": [
+"ProductionTechniqueType"
+],
+"range": [
+"Instantiation"
+]
+},
+"isPublicationDateOf": {
+"domain": [
+"Date"
+],
+"range": [
+"RecordResource"
+]
+},
+"isPublisherOf": {
+"domain": [
+"Agent"
+],
+"range": [
+"RecordResource"
+]
+},
+"isReceiverOf": {
+"domain": [
+"Agent"
+],
+"range": [
+"Instantiation",
+"RecordResource"
+]
+},
+"isRecordResourceAssociatedWithRecordResource": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"RecordResource"
+]
+},
+"isRecordSetTypeOf": {
+"domain": [
+"RecordSetType"
+],
+"range": [
+"RecordSet"
+]
+},
+"isRecordStateOf": {
+"domain": [
+"RecordState"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"isRelatedTo": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"isReplyTo": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"RecordResource"
+]
+},
+"isRepresentationTypeOf": {
+"domain": [
+"RepresentationType"
+],
+"range": [
+"Instantiation"
+]
+},
+"isRepresentedByContentOf": {
+"domain": [
+"Thing"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"isResponsibleForIssuing": {
+"domain": [
+"Agent"
+],
+"range": [
+"Rule"
+]
+},
+"isRuleAssociatedWith": {
+"domain": [
+"Rule"
+],
+"range": [
+"Thing"
+]
+},
+"isSenderOf": {
+"domain": [
+"Agent"
+],
+"range": [
+"Instantiation",
+"RecordResource"
+]
+},
+"isSourceOfInformationOfRecordResource": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"RecordResource"
+]
+},
+"isSubdivisionOfTransitive": {
+"domain": [
+"Group"
+],
+"range": [
+"Group"
+]
+},
+"isSubeventOfTransitive": {
+"domain": [
+"Event"
+],
+"range": [
+"Event"
+]
+},
+"isSubordinateToTransitive": {
+"domain": [
+"Agent"
+],
+"range": [
+"Agent"
+]
+},
+"isSuccessorOf": {
+"domain": [
+"Agent"
+],
+"range": [
+"Agent"
+]
+},
+"isTitleTypeOf": {
+"domain": [
+"TitleType"
+],
+"range": [
+"Title"
+]
+},
+"isToUseDateOf": {
+"domain": [
+"Date"
+],
+"range": [
+"Appellation"
+]
+},
+"isUnitOfMeasurementOf": {
+"domain": [
+"UnitOfMeasurement"
+],
+"range": [
+"Extent"
+]
+},
+"isWithin": {
+"domain": [
+"Date"
+],
+"range": [
+"Date"
+]
+},
+"issuedBy": {
+"domain": [
+"Rule"
+],
+"range": [
+"Agent"
+]
+},
+"knowingOfRelation_role": {
+"domain": [
+"KnowingOfRelation"
+],
+"range": [
+"KnowingOfRelation"
+]
+},
+"knowingRelation_role": {
+"domain": [
+"KnowingRelation"
+],
+"range": [
+"KnowingRelation"
+]
+},
+"knownBy": {
+"domain": [
+"Person"
+],
+"range": [
+"Person"
+]
+},
+"knows": {
+"domain": [
+"Person"
+],
+"range": [
+"Person"
+]
+},
+"knowsOf": {
+"domain": [
+"Person"
+],
+"range": [
+"Person"
+]
+},
+"lastModificationDate": {
+"domain": [
+"Thing"
+],
+"range": [
+"Literal"
+]
+},
+"latitude": {
+"domain": [
+"Coordinates"
+],
+"range": [
+"Literal"
+]
+},
+"leadershipRelation_role": {
+"domain": [
+"LeadershipRelation"
+],
+"range": [
+"LeadershipRelation"
+]
+},
+"leadershipWithPosition": {
+"domain": [
+"LeadershipRelation"
+],
+"range": [
+"Position"
+]
+},
+"length": {
+"domain": [
+"Thing"
+],
+"range": [
+"Literal"
+]
+},
+"location": {
+"domain": [
+"Place"
+],
+"range": [
+"Literal"
+]
+},
+"longitude": {
+"domain": [
+"Coordinates"
+],
+"range": [
+"Literal"
+]
+},
+"managementRelation_role": {
+"domain": [
+"ManagementRelation"
+],
+"range": [
+"ManagementRelation"
+]
+},
+"mandateRelation_role": {
+"domain": [
+"MandateRelation"
+],
+"range": [
+"MandateRelation"
+]
+},
+"measure": {
+"domain": [
+"Thing"
+],
+"range": [
+"Literal"
+]
+},
+"membershipRelation_role": {
+"domain": [
+"MembershipRelation"
+],
+"range": [
+"MembershipRelation"
+]
+},
+"membershipWithPosition": {
+"domain": [
+"MembershipRelation"
+],
+"range": [
+"Position"
+]
+},
+"migratedFrom": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Instantiation"
+]
+},
+"migratedInto": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Instantiation"
+]
+},
+"migrationDate": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Literal"
+]
+},
+"migrationRelation_role": {
+"domain": [
+"MigrationRelation"
+],
+"range": [
+"MigrationRelation"
+]
+},
+"modificationDate": {
+"domain": [
+"Thing"
+],
+"range": [
+"Literal"
+]
+},
+"mostMembersWithAccumulationDate": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Literal"
+]
+},
+"mostMembersWithCreationDate": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Literal"
+]
+},
+"name": {
+"domain": [
+"Thing"
+],
+"range": [
+"Literal"
+]
+},
+"narrower": {
+"domain": [],
+"range": []
+},
+"normalizedDateValue": {
+"domain": [
+"Date"
+],
+"range": [
+"Literal"
+]
+},
+"normalizedValue": {
+"domain": [
+"Appellation",
+"Date"
+],
+"range": [
+"Literal"
+]
+},
+"note": {
+"domain": [
+"Thing"
+],
+"range": [
+"Literal"
+]
+},
+"occupiesOrOccupied": {
+"domain": [
+"Person"
+],
+"range": [
+"Position"
+]
+},
+"occurredAtDate": {
+"domain": [
+"Event"
+],
+"range": [
+"Date"
+]
+},
+"organicOrFunctionalProvenanceRelation_role": {
+"domain": [
+"OrganicOrFunctionalProvenanceRelation"
+],
+"range": [
+"OrganicOrFunctionalProvenanceRelation"
+]
+},
+"organicProvenanceRelation_role": {
+"domain": [
+"OrganicProvenanceRelation"
+],
+"range": [
+"OrganicProvenanceRelation"
+]
+},
+"overlapsOrOverlapped": {
+"domain": [
+"Place"
+],
+"range": [
+"Place"
+]
+},
+"ownershipRelation_role": {
+"domain": [
+"OwnershipRelation"
+],
+"range": [
+"OwnershipRelation"
+]
+},
+"performanceRelation_role": {
+"domain": [
+"PerformanceRelation"
+],
+"range": [
+"PerformanceRelation"
+]
+},
+"performsOrPerformed": {
+"domain": [
+"Agent"
+],
+"range": [
+"Activity"
+]
+},
+"physicalCharacteristicsNote": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Literal"
+]
+},
+"physicalOrLogicalExtent": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Literal"
+]
+},
+"placeRelation_role": {
+"domain": [
+"PlaceRelation"
+],
+"range": [
+"PlaceRelation"
+]
+},
+"positionHoldingRelation_role": {
+"domain": [
+"PositionHoldingRelation"
+],
+"range": [
+"PositionHoldingRelation"
+]
+},
+"positionIsContextOfLeadershipRelation": {
+"domain": [
+"Position"
+],
+"range": [
+"LeadershipRelation"
+]
+},
+"positionIsContextOfMembershipRelation": {
+"domain": [
+"Position"
+],
+"range": [
+"MembershipRelation"
+]
+},
+"positionToGroupRelation_role": {
+"domain": [
+"PositionToGroupRelation"
+],
+"range": [
+"PositionToGroupRelation"
+]
+},
+"precededInSequence": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"precedesInSequenceTransitive": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"precedesInTime": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"precedesOrPreceded": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"precedesProxyInSequence": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Proxy"
+]
+},
+"productionTechnique": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Literal"
+]
+},
+"proxyDirectlyFollowsInSequence": {
+"domain": [
+"Proxy"
+],
+"range": [
+"RecordResource"
+]
+},
+"proxyDirectlyFollowsProxyInSequence": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Proxy"
+]
+},
+"proxyDirectlyIncludes": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Record",
+"RecordSet"
+]
+},
+"proxyDirectlyIncludesProxy": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Proxy"
+]
+},
+"proxyDirectlyPrecedesInSequence": {
+"domain": [
+"Proxy"
+],
+"range": [
+"RecordResource"
+]
+},
+"proxyDirectlyPrecedesProxyInSequence": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Proxy"
+]
+},
+"proxyFollowsInSequence": {
+"domain": [
+"Proxy"
+],
+"range": [
+"RecordResource"
+]
+},
+"proxyFollowsProxyInSequenceTransitive": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Proxy"
+]
+},
+"proxyFor": {
+"domain": [
+"Proxy"
+],
+"range": [
+"RecordResource"
+]
+},
+"proxyHasConstituent": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"proxyHasConstituentProxyTransitive": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Proxy"
+]
+},
+"proxyHasDirectConstituent": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"proxyHasDirectConstituentProxy": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Proxy"
+]
+},
+"proxyIn": {
+"domain": [
+"Proxy"
+],
+"range": [
+"RecordResource"
+]
+},
+"proxyInRecord": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Record"
+]
+},
+"proxyInRecordSet": {
+"domain": [
+"Proxy"
+],
+"range": [
+"RecordSet"
+]
+},
+"proxyIncludes": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Record",
+"RecordSet"
+]
+},
+"proxyIncludesProxyTransitive": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Proxy"
+]
+},
+"proxyIsConstituentOf": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"proxyIsConstituentOfProxyTransitive": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Proxy"
+]
+},
+"proxyIsDirectConstituentOf": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"proxyIsDirectConstituentOfProxy": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Proxy"
+]
+},
+"proxyIsDirectlyIncludedIn": {
+"domain": [
+"Proxy"
+],
+"range": [
+"RecordSet"
+]
+},
+"proxyIsDirectlyIncludedInProxy": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Proxy"
+]
+},
+"proxyIsIncludedIn": {
+"domain": [
+"Proxy"
+],
+"range": [
+"RecordSet"
+]
+},
+"proxyIsIncludedInProxyTransitive": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Proxy"
+]
+},
+"proxyPrecedesInSequence": {
+"domain": [
+"Proxy"
+],
+"range": [
+"RecordResource"
+]
+},
+"proxyPrecedesProxyInSequenceTransitive": {
+"domain": [
+"Proxy"
+],
+"range": [
+"Proxy"
+]
+},
+"publicationDate": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Literal"
+]
+},
+"qualityOfRepresentationNote": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Literal"
+]
+},
+"quantity": {
+"domain": [
+"Extent"
+],
+"range": [
+"decimal"
+]
+},
+"rankInHierarchy": {
+"domain": [
+"Proxy",
+"RecordResource"
+],
+"range": [
+"int"
+]
+},
+"rankInSequence": {
+"domain": [
+"Proxy",
+"RecordResource"
+],
+"range": [
+"int"
+]
+},
+"recordResourceExtent": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Literal"
+]
+},
+"recordResourceGeneticRelation_role": {
+"domain": [
+"RecordResourceGeneticRelation"
+],
+"range": [
+"RecordResourceGeneticRelation"
+]
+},
+"recordResourceHasSourceOfInformation": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"RecordResource"
+]
+},
+"recordResourceHoldingRelation_role": {
+"domain": [
+"RecordResourceHoldingRelation"
+],
+"range": [
+"RecordResourceHoldingRelation"
+]
+},
+"recordResourceSourceOfInformation": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Literal"
+]
+},
+"recordResourceStructure": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Literal"
+]
+},
+"recordResourceToInstantiationRelation_role": {
+"domain": [
+"RecordResourceToInstantiationRelation"
+],
+"range": [
+"RecordResourceToInstantiationRelation"
+]
+},
+"recordResourceToRecordResourceRelation_role": {
+"domain": [
+"RecordResourceToRecordResourceRelation"
+],
+"range": [
+"RecordResourceToRecordResourceRelation"
+]
+},
+"referenceSystem": {
+"domain": [
+"Thing"
+],
+"range": [
+"Literal"
+]
+},
+"regulatesOrRegulated": {
+"domain": [
+"Rule"
+],
+"range": [
+"Thing"
+]
+},
+"relationCertainty": {
+"domain": [
+"Relation"
+],
+"range": [
+"Literal"
+]
+},
+"relationConnects": {
+"domain": [
+"Relation"
+],
+"range": [
+"Thing"
+]
+},
+"relationHasContext": {
+"domain": [
+"Relation"
+],
+"range": [
+"Thing"
+]
+},
+"relationHasDate": {
+"domain": [
+"Relation"
+],
+"range": [
+"Date"
+]
+},
+"relationHasSource": {
+"domain": [
+"Relation"
+],
+"range": [
+"Thing"
+]
+},
+"relationHasTarget": {
+"domain": [
+"Relation"
+],
+"range": [
+"Thing"
+]
+},
+"relationSource": {
+"domain": [
+"Relation"
+],
+"range": [
+"Literal"
+]
+},
+"relationState": {
+"domain": [
+"Relation"
+],
+"range": [
+"Literal"
+]
+},
+"relation_role": {
+"domain": [
+"Relation"
+],
+"range": [
+"Relation"
+]
+},
+"resultedFromTheMergerOf": {
+"domain": [
+"CorporateBody"
+],
+"range": [
+"CorporateBody"
+]
+},
+"resultedFromTheSplitOf": {
+"domain": [
+"CorporateBody"
+],
+"range": [
+"CorporateBody"
+]
+},
+"resultsOrResultedFrom": {
+"domain": [
+"Thing"
+],
+"range": [
+"Event"
+]
+},
+"resultsOrResultedIn": {
+"domain": [
+"Event"
+],
+"range": [
+"Thing"
+]
+},
+"roleIsContextOfCreationRelation": {
+"domain": [
+"RoleType"
+],
+"range": [
+"CreationRelation"
+]
+},
+"ruleFollowed": {
+"domain": [
+"Thing"
+],
+"range": [
+"Literal"
+]
+},
+"ruleRelation_role": {
+"domain": [
+"RuleRelation"
+],
+"range": [
+"RuleRelation"
+]
+},
+"scopeAndContent": {
+"domain": [
+"RecordResource"
+],
+"range": [
+"Literal"
+]
+},
+"sentimentOrEmotionExpressed": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Literal"
+]
+},
+"sequentialRelation_role": {
+"domain": [
+"SequentialRelation"
+],
+"range": [
+"SequentialRelation"
+]
+},
+"siblingRelation_role": {
+"domain": [
+"SiblingRelation"
+],
+"range": [
+"SiblingRelation"
+]
+},
+"someMembersWithAccumulationDate": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Literal"
+]
+},
+"someMembersWithCreationDate": {
+"domain": [
+"RecordSet"
+],
+"range": [
+"Literal"
+]
+},
+"spouseRelation_role": {
+"domain": [
+"SpouseRelation"
+],
+"range": [
+"SpouseRelation"
+]
+},
+"structure": {
+"domain": [
+"Instantiation",
+"RecordResource"
+],
+"range": [
+"Literal"
+]
+},
+"studiesOrStudiedAt": {
+"domain": [
+"Person"
+],
+"range": [
+"Group"
+]
+},
+"studyAtRelation_role": {
+"domain": [
+"StudyAtRelation"
+],
+"range": [
+"StudyAtRelation"
+]
+},
+"teachingRelation_role": {
+"domain": [
+"TeachingRelation"
+],
+"range": [
+"TeachingRelation"
+]
+},
+"technicalCharacteristics": {
+"domain": [
+"Mechanism"
+],
+"range": [
+"Literal"
+]
+},
+"temporalRelation_role": {
+"domain": [
+"TemporalRelation"
+],
+"range": [
+"TemporalRelation"
+]
+},
+"textualValue": {
+"domain": [
+"Appellation",
+"Date",
+"Extent"
+],
+"range": [
+"Literal"
+]
+},
+"thingIsConnectedToRelation": {
+"domain": [
+"Thing"
+],
+"range": [
+"Relation"
+]
+},
+"thingIsContextOfRelation": {
+"domain": [
+"Thing"
+],
+"range": [
+"Relation"
+]
+},
+"thingIsSourceOfRelation": {
+"domain": [
+"Thing"
+],
+"range": [
+"Relation"
+]
+},
+"thingIsTargetOfRelation": {
+"domain": [
+"Thing"
+],
+"range": [
+"Relation"
+]
+},
+"title": {
+"domain": [
+"Instantiation",
+"RecordResource",
+"Rule"
+],
+"range": [
+"Literal"
+]
+},
+"topConceptOf": {
+"domain": [],
+"range": []
+},
+"type": {
+"domain": [
+"Thing"
+],
+"range": [
+"Literal"
+]
+},
+"typeRelation_role": {
+"domain": [
+"TypeRelation"
+],
+"range": [
+"TypeRelation"
+]
+},
+"unitOfMeasurement": {
+"domain": [
+"Extent"
+],
+"range": [
+"Literal"
+]
+},
+"usedFromDate": {
+"domain": [
+"Appellation"
+],
+"range": [
+"Literal"
+]
+},
+"usedToDate": {
+"domain": [
+"Appellation"
+],
+"range": [
+"Literal"
+]
+},
+"version": {
+"domain": [],
+"range": []
+},
+"wasComponentOf": {
+"domain": [
+"Instantiation"
+],
+"range": [
+"Instantiation"
+]
+},
+"wasConstituentOf": {
+"domain": [
+"Record",
+"RecordPart"
+],
+"range": [
+"Record",
+"RecordPart"
+]
+},
+"wasContainedBy": {
+"domain": [
+"Place"
+],
+"range": [
+"Place"
+]
+},
+"wasIncludedIn": {
+"domain": [
+"Record",
+"RecordSet"
+],
+"range": [
+"RecordSet"
+]
+},
+"wasLastUpdatedAtDate": {
+"domain": [
+"Thing"
+],
+"range": [
+"Date"
+]
+},
+"wasMergedInto": {
+"domain": [
+"CorporateBody"
+],
+"range": [
+"CorporateBody"
+]
+},
+"wasPartOf": {
+"domain": [
+"Thing"
+],
+"range": [
+"Thing"
+]
+},
+"wasSplitInto": {
+"domain": [
+"CorporateBody"
+],
+"range": [
+"CorporateBody"
+]
+},
+"wasSubdivisionOf": {
+"domain": [
+"Group"
+],
+"range": [
+"Group"
+]
+},
+"wasSubeventOf": {
+"domain": [
+"Event"
+],
+"range": [
+"Event"
+]
+},
+"wasSubordinateTo": {
+"domain": [
+"Agent"
+],
+"range": [
+"Agent"
+]
+},
+"wasUsedFromDate": {
+"domain": [
+"Appellation"
+],
+"range": [
+"Date"
+]
+},
+"wasUsedToDate": {
+"domain": [
+"Appellation"
+],
+"range": [
+"Date"
+]
+},
+"wholePartRelation_role": {
+"domain": [
+"WholePartRelation"
+],
+"range": [
+"WholePartRelation"
+]
+},
+"width": {
+"domain": [
+"Thing"
+],
+"range": [
+"Literal"
+]
+},
+"workRelation_role": {
+"domain": [
+"WorkRelation"
+],
+"range": [
+"WorkRelation"
+]
+}
+},
+"record_set_types": [
+"https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Collection",
+"https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#File",
+"https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Fonds",
+"https://www.ica.org/standards/RiC/vocabularies/recordSetTypes#Series"
+],
+"source": "RiC-O 1.1, International Council on Archives, CC BY 4.0"
+}

@@ -1,0 +1,96 @@
+dev: 40 invented documents, 84 queries
+
+OCR: share of wrong characters
+                                                    all      light     medium      heavy
+  full image cleaning                             0.004      0.001      0.001      0.020
+    95% interval                              0.00–0.01
+  without removing long lines                     0.015      0.001      0.001      0.086
+  without removing grain                          0.172      0.003      0.005      1.000
+  without evening the background                  0.508      0.000      0.719      0.912
+  cleaning of version 1                           0.052      0.000      0.026      0.236
+  no cleaning at all                              0.546      0.002      0.772      0.981
+
+Can the OCR confidence find wrong words?
+                                                  words      wrong      share
+  low confidence                                     66         22      0.333
+  high confidence                                  1394          7      0.005
+
+Names in each document, after linking
+                                              precision     recall         F1   95% int.
+  PER                                             0.949      0.949      0.949  0.91–0.98
+  LOC                                             1.000      0.944      0.971  0.94–1.00
+  ORG                                             0.882      1.000      0.938  0.86–1.00
+  DATE                                            0.980      0.960      0.970  0.91–1.00
+    dev_02 PER: found ['Bellini'], should be ['Carlo Bellini']
+    dev_03 PER: found ['Bellini'], should be ['Carlo Bellini']
+    dev_11 DATE: found -, should be ['1931-07-19']
+    dev_19 LOC: found -, should be ['Tunisi']
+    dev_19 ORG: found ['Comitato di Tunisi'], should be -
+    dev_21 PER: found ['Marsala'], should be -
+    dev_21 LOC: found -, should be ['Marsala']
+    dev_23 PER: found ['Amato'], should be ['Giuseppe Amato']
+    dev_26 LOC: found -, should be ['La Goletta']
+    dev_29 ORG: found ['Comitato di Palermo'], should be -
+    dev_32 PER: found -, should be ['Teresa Bellini']
+    dev_34 PER: found -, should be ['Bruno']
+    dev_36 PER: found ['Padrino'], should be -
+    dev_38 DATE: found ['1926-02'], should be ['1926-02-08']
+
+Names: F1 without one part
+                                                    PER        LOC        ORG       DATE
+  everything                                      0.949      0.971      0.938      0.970
+  language model only, no rules                   0.876      0.819      0.286      0.970
+  rules only, no language model                   0.627      0.800      1.000      0.970
+  no linking of spellings and short names         0.802      0.971      0.938      0.970
+  perfect text instead of the OCR                 0.954      0.971      0.938      1.000
+
+Do the marks 'to check' point to the mistakes?
+                                                  names      wrong      share
+  marked as doubtful                                 19          3      0.158
+  not marked                                        210          5      0.024
+
+Suggested description: share of correct values
+                                                correct   95% int.
+    dev_35 type: found documento, should be avviso
+  type                                            0.975  0.93–1.00
+    dev_11 date: found None, should be 1931-07-19
+    dev_38 date: found 1926-02, should be 1926-02-08
+  date                                            0.950  0.88–1.00
+    dev_17 creator: found None, should be Marco Neri
+    dev_32 creator: found Franco Bellini, should be Teresa Bellini
+  creator                                         0.950  0.88–1.00
+
+Search: mean reciprocal rank (1 = right document first)
+                                                    all      words    meaning       name      first
+  coverage + topic (used)                         0.774      0.988      0.554      0.833      0.702
+    95% interval                              0.69–0.85  0.96–1.00  0.43–0.69
+  exact words only (BM25)                         0.595      1.000      0.179      0.708      0.571
+    number of queries                                84         40         40          4
+  coverage only                                   0.744      1.000      0.463      1.000      0.679
+  topic only                                      0.570      0.753      0.442      0.019      0.452
+  without typo correction                         0.753      0.988      0.528      0.667      0.679
+    name: 'Carlo Belini' -> dev_07, right one dev_01: 3
+    words: 'la pesca va male' -> dev_25, right one dev_02: 2
+    meaning: 'pescatori siciliani' -> dev_25, right one dev_02: not found
+    meaning: 'mobili per la classe' -> dev_27, right one dev_03: 5
+    meaning: 'stipendio degli operai' -> dev_34, right one dev_04: 2
+    meaning: 'una nave in partenza' -> dev_24, right one dev_05: 4
+    meaning: 'malattia dei bambini' -> dev_03, right one dev_06: 3
+    meaning: 'prestito di denaro' -> dev_04, right one dev_08: 2
+    meaning: 'fuoco e libri bruciati' -> dev_38, right one dev_10: 2
+    meaning: 'moglie in ansia' -> dev_02, right one dev_13: 2
+    meaning: 'guarigione di un malato' -> dev_20, right one dev_14: not found
+    meaning: 'scoperta archeologica' -> dev_35, right one dev_15: 4
+    meaning: 'sciopero degli operai' -> dev_34, right one dev_17: not found
+    meaning: 'corsi di sera per adulti' -> dev_06, right one dev_19: not found
+    meaning: 'lista degli emigranti giunti via mare' -> dev_40, right one dev_21: 4
+    meaning: 'certificato di nascita di un maschietto' -> dev_31, right one dev_22: 3
+    meaning: 'un parente viene alle nozze' -> dev_32, right one dev_24: not found
+    meaning: 'commercio di prodotti ittici' -> dev_30, right one dev_25: 4
+    meaning: 'prezzi e partenze dei traghetti' -> dev_04, right one dev_27: 6
+    meaning: 'attestato di merito per chi curava i malati' -> dev_20, right one dev_29: 2
+    meaning: 'cattive notizie sulla salute del padre' -> dev_13, right one dev_32: not found
+    meaning: 'acquisto di libri scolastici' -> dev_38, right one dev_33: not found
+    meaning: 'sacramento per un neonato' -> dev_20, right one dev_36: 3
+    meaning: 'una scienziata all'estero' -> dev_18, right one dev_37: 7
+    meaning: 'richiesta di risarcimento per merce rubata' -> dev_10, right one dev_40: 6
