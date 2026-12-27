@@ -50,6 +50,21 @@ def test_words_at_the_start_of_a_line_are_not_places():
     assert found("Addì quattordici giugno 1883 fu battezzato", "LOC") == []
 
 
+@pytest.mark.parametrize(("greeting", "name", "label"), [
+    ("Illustre collega Ricci,", "Ricci", "PER"),
+    ("Illustre signor Bellini,", "Bellini", "PER"),
+    ("Spett. Ditta Ferrara,", "Ditta Ferrara", "ORG"),
+    ("Spett. Banca di Sicilia,", "Banca di Sicilia", "ORG")])
+def test_greetings_are_not_names(greeting, name, label):
+    # The date matters: without a line before the greeting the model often makes no mistake.
+    mentions = extract(f"Trapani, 4 aprile 1912\n\n{greeting}\nle scrivo per il congresso.")
+    assert [(m["value"], m["label"]) for m in mentions if m["label"] != "DATE"] == [("Trapani", "LOC"), (name, label)]
+
+
+def test_a_surname_that_is_also_a_greeting_is_kept():
+    assert found("La riforma di Gentile fu discussa.", "PER") == ["Gentile"]
+
+
 def test_names_do_not_continue_on_the_next_line():
     assert "Parrocchia di San Nicola" in found("Parrocchia di San Nicola\nTrapani", "ORG")
 

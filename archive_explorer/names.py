@@ -30,6 +30,7 @@ GREETING_WORDS = (r"car[oaie]|carissim[oaie]|gentil[ei]|gent\.m[oa]|gentilissim[
                   r"spettabile|dilett[oa]|amatissim[oa]|tu[oa]|su[oa]|vostr[oa]|salut[aio]|devotissim[oa]|"
                   r"affezionatissim[oa]|affezionat[oa]|firmat[oa]")
 GREETINGS = re.compile(rf"^(?:(?:{GREETING_WORDS})[,\s]+)+", re.IGNORECASE)
+ONLY_GREETINGS = re.compile(rf"(?:{GREETING_WORDS})(?:\s+(?:{GREETING_WORDS}))*", re.IGNORECASE)
 
 # Headings of documents that the language model may take for a name.
 HEADINGS = {"verbale", "registro", "avviso", "ricevuta", "fattura", "quietanza", "telegramma", "certificato",

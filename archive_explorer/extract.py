@@ -14,6 +14,7 @@ from .names import (
     GREETING_WORDS,
     GREETINGS,
     HEADINGS,
+    ONLY_GREETINGS,
     PLACES,
     TITLE_WORDS,
     is_capitals,
@@ -129,6 +130,10 @@ def find_in_capitals(mentions):
                 mentions.add("PER", start + match.start(), start + match.end(), "list of first names")
 
 
+def starts_line(token):
+    return token.i == 0 or "\n" in token.nbor(-1).text
+
+
 def trim_entity(tokens):
     """Remove words that spaCy often adds to a name, or return [] if it is not a name at all."""
     while len(tokens) > 1 and (tokens[0].pos_ in ("VERB", "AUX", "ADP") or not tokens[0].text[0].isupper()):
@@ -137,6 +142,8 @@ def trim_entity(tokens):
         tokens = tokens[1:]  # "Presiede Carlo Bellini"
     if len(tokens) == 1 and (tokens[0].pos_ != "PROPN" or tokens[0].lower_ in HEADINGS):
         return []            # a common word at the start of a sentence, such as "Domani"
+    if tokens and starts_line(tokens[0]) and ONLY_GREETINGS.fullmatch(" ".join(t.text for t in tokens)):
+        return []            # "Illustre collega Ricci": but in "la riforma di Gentile" it is a surname
     if tokens and tokens[-1].text[0].islower():
         return []            # "Registro delle iscrizioni"
     return tokens
